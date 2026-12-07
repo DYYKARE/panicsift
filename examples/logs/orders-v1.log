@@ -1,0 +1,1377 @@
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.688346013Z {"time":"2026-12-07T17:03:25.688119347Z","level":"INFO","msg":"listening","addr":"127.0.0.1:18101","version":"v1"}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.706665138Z {"time":"2026-12-07T17:03:25.70663193Z","level":"INFO","msg":"request","method":"GET","path":"/healthz","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.713135555Z {"time":"2026-12-07T17:03:25.712923388Z","level":"INFO","msg":"listening","addr":"127.0.0.1:18102","version":"v1"}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.73367543Z {"time":"2026-12-07T17:03:25.733647597Z","level":"INFO","msg":"request","method":"GET","path":"/healthz","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.739843347Z {"time":"2026-12-07T17:03:25.739660763Z","level":"INFO","msg":"listening","addr":"127.0.0.1:18103","version":"v1"}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.755732472Z {"time":"2026-12-07T17:03:25.75569368Z","level":"INFO","msg":"request","method":"GET","path":"/healthz","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.756342555Z {"time":"2026-12-07T17:03:25.756180597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.756345472Z {"time":"2026-12-07T17:03:25.756172222Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.756347055Z {"time":"2026-12-07T17:03:25.756150972Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.77417893Z {"time":"2026-12-07T17:03:25.774108722Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.774297513Z {"time":"2026-12-07T17:03:25.774193805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.774299138Z {"time":"2026-12-07T17:03:25.774193597Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.793261972Z {"time":"2026-12-07T17:03:25.793224013Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.793338805Z {"time":"2026-12-07T17:03:25.793285847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.793343055Z {"time":"2026-12-07T17:03:25.793269722Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.81113718Z {"time":"2026-12-07T17:03:25.81103768Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.811139347Z {"time":"2026-12-07T17:03:25.811032888Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.811141513Z {"time":"2026-12-07T17:03:25.811028472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.828032888Z {"time":"2026-12-07T17:03:25.827922097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.828047763Z {"time":"2026-12-07T17:03:25.827899222Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.828088638Z {"time":"2026-12-07T17:03:25.828029055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844241305Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:57084: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844244847Z goroutine 18 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844245555Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844245763Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844245888Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844246055Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.84424618Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844247013Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844248638Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de363121e0}, 0x32de363023c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844248763Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844248972Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de363121e0?}, 0x324fff06?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844249097Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844249263Z net/http.(*ServeMux).ServeHTTP(0x32de36269a18?, {0x5ac998, 0x32de363121e0}, 0x32de363023c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844249388Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.84425018Z main.accessLog.func1({0x5ac998, 0x32de363121e0}, 0x32de363023c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844250347Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844250472Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de363121e0?}, 0x32de36269ae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844259055Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844259472Z net/http.serverHandler.ServeHTTP({0x32de36222000?}, {0x5ac998?, 0x32de363121e0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844259597Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844261388Z net/http.(*conn).serve(0x32de36218000, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844261513Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844261722Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844261847Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844296638Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:44570: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844297388Z goroutine 18 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844297847Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844297972Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844298305Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84429843Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844298555Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844298805Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844300805Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a55121e0}, 0x5965a55023c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84430093Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844301138Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a55121e0?}, 0x3250bf68?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844301263Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84430143Z net/http.(*ServeMux).ServeHTTP(0x5965a554fa18?, {0x5ac998, 0x5965a55121e0}, 0x5965a55023c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844301555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844302388Z main.accessLog.func1({0x5ac998, 0x5965a55121e0}, 0x5965a55023c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844302513Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844302638Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a55121e0?}, 0x5965a554fae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844302805Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84430293Z net/http.serverHandler.ServeHTTP({0x5965a5422000?}, {0x5ac998?, 0x5965a55121e0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844303055Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844307513Z net/http.(*conn).serve(0x5965a5418000, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84430768Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844307847Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844308013Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84436293Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47376: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84436343Z goroutine 18 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844363597Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844363722Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844363847Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844363972Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844366763Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844366972Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844367263Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844367388Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844367555Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806262d0?}, 0x32507e77?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84436768Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844367847Z net/http.(*ServeMux).ServeHTTP(0x13f98064da18?, {0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844367972Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844368388Z main.accessLog.func1({0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844368555Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84436868Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806262d0?}, 0x13f98064dae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844368805Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844368972Z net/http.serverHandler.ServeHTTP({0x13f980616000?}, {0x5ac998?, 0x13f9806262d0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844369097Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84436943Z net/http.(*conn).serve(0x13f98060a000, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844369555Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844369763Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844369888Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844673305Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:57088: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844674347Z goroutine 9 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844674472Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844674638Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844674763Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.84467493Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844675055Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844675263Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844676013Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de362925a0}, 0x32de36130500)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.84467618Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844676347Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de362925a0?}, 0x325705b0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844676472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844676638Z net/http.(*ServeMux).ServeHTTP(0x32de361a3a18?, {0x5ac998, 0x32de362925a0}, 0x32de36130500)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844676763Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844677222Z main.accessLog.func1({0x5ac998, 0x32de362925a0}, 0x32de36130500)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844677388Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844677513Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de362925a0?}, 0x32de361a3ae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844677763Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844677888Z net/http.serverHandler.ServeHTTP({0x32de361ba480?}, {0x5ac998?, 0x32de362925a0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844678013Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844678722Z net/http.(*conn).serve(0x32de36280360, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844678888Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.844679013Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.84467918Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84471043Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:44582: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844710847Z goroutine 37 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844711263Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844711388Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844711555Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84471168Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844711805Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.84471218Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844712388Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a55122d0}, 0x5965a5502500)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844712555Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844712722Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a55122d0?}, 0x3257a050?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844712847Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844712972Z net/http.(*ServeMux).ServeHTTP(0x5965a5576a18?, {0x5ac998, 0x5965a55122d0}, 0x5965a5502500)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844713097Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844713472Z main.accessLog.func1({0x5ac998, 0x5965a55122d0}, 0x5965a5502500)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844713638Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844713763Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a55122d0?}, 0x5965a5576ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844713888Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714013Z net/http.serverHandler.ServeHTTP({0x5965a5516200?}, {0x5ac998?, 0x5965a55122d0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714138Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714513Z net/http.(*conn).serve(0x5965a5506360, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714638Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714763Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.844714888Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84476068Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47388: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844761472Z goroutine 23 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844761972Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844762388Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844762513Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844762638Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844762763Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844763305Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844763888Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844764263Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844764472Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806263c0?}, 0x32588a09?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84476893Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844769097Z net/http.(*ServeMux).ServeHTTP(0x13f98053ca18?, {0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844769222Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844769722Z main.accessLog.func1({0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844769888Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844770055Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806263c0?}, 0x13f98053cae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84477018Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844770347Z net/http.serverHandler.ServeHTTP({0x13f980616300?}, {0x5ac998?, 0x13f9806263c0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844770472Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844771013Z net/http.(*conn).serve(0x13f98060a510, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844771138Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.844771263Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.84477143Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.86261693Z {"time":"2026-12-07T17:03:25.862525388Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.862620347Z {"time":"2026-12-07T17:03:25.862522805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.862623305Z {"time":"2026-12-07T17:03:25.862506805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.878976555Z {"time":"2026-12-07T17:03:25.878885097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.879023847Z {"time":"2026-12-07T17:03:25.87891918Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.879062097Z {"time":"2026-12-07T17:03:25.878983638Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.896139638Z {"time":"2026-12-07T17:03:25.89602143Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1006","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.896179763Z {"time":"2026-12-07T17:03:25.896149263Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1006","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.896361805Z {"time":"2026-12-07T17:03:25.896218055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1006","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.916242263Z {"time":"2026-12-07T17:03:25.916008597Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.916287138Z {"time":"2026-12-07T17:03:25.915863763Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.916784513Z {"time":"2026-12-07T17:03:25.91615618Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.933754222Z {"time":"2026-12-07T17:03:25.933559847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1007","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.933792972Z {"time":"2026-12-07T17:03:25.933427138Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1007","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.933802472Z {"time":"2026-12-07T17:03:25.933344347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1007","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.952797597Z {"time":"2026-12-07T17:03:25.95257593Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1008","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.952801722Z {"time":"2026-12-07T17:03:25.95256943Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1008","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.953069763Z {"time":"2026-12-07T17:03:25.952908888Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1008","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970401763Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:44590: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970406555Z goroutine 20 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970407472Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970407597Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970408305Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970408472Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970408597Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.97040918Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.97040968Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5512690}, 0x5965a55028c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970409805Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.97040993Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5512690?}, 0x39cc9b0b?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970410055Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970410513Z net/http.(*ServeMux).ServeHTTP(0x5965a54c3a18?, {0x5ac998, 0x5965a5512690}, 0x5965a55028c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970410972Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970412638Z main.accessLog.func1({0x5ac998, 0x5965a5512690}, 0x5965a55028c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970412763Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970413138Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5512690?}, 0x5965a54c3ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970413263Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970413597Z net/http.serverHandler.ServeHTTP({0x5965a5422140?}, {0x5ac998?, 0x5965a5512690?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970413722Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970414805Z net/http.(*conn).serve(0x5965a54181b0, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970414888Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970415138Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.970415555Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970856513Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:57104: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970857138Z goroutine 37 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970857263Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970857513Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970857888Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970858097Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970858222Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970858722Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970859055Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de363124b0}, 0x32de363028c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97085918Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970859638Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de363124b0?}, 0x39ce2bc2?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970859763Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97086018Z net/http.(*ServeMux).ServeHTTP(0x32de3629da18?, {0x5ac998, 0x32de363124b0}, 0x32de363028c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970860597Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970861138Z main.accessLog.func1({0x5ac998, 0x32de363124b0}, 0x32de363028c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970861305Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97086168Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de363124b0?}, 0x32de3629dae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970861805Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97086193Z net/http.serverHandler.ServeHTTP({0x32de36316040?}, {0x5ac998?, 0x32de363124b0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970862055Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97086268Z net/http.(*conn).serve(0x32de363061b0, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970862805Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97086293Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.970863347Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970967597Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47390: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970968597Z goroutine 11 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970969222Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97096968Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970969805Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97096993Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970970055Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970974097Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970982305Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97098243Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970982847Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9807121e0?}, 0x39ccfe00?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970982972Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970983472Z net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970983555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97098518Z main.accessLog.func1({0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970986055Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97098618Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9807121e0?}, 0x13f9805b9ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970986263Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970986722Z net/http.serverHandler.ServeHTTP({0x13f980556480?}, {0x5ac998?, 0x13f9807121e0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970986847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970988347Z net/http.(*conn).serve(0x13f98059c480, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970988472Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970988638Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.970988763Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972254763Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:57118: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972262138Z goroutine 25 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972262638Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972262888Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972263305Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97226343Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972263555Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972264138Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972265888Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de362405a0}, 0x32de3622c8c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97226643Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972266597Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de362405a0?}, 0x39eaab01?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972266722Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972266847Z net/http.(*ServeMux).ServeHTTP(0x32de3619ea18?, {0x5ac998, 0x32de362405a0}, 0x32de3622c8c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972266972Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972267847Z main.accessLog.func1({0x5ac998, 0x32de362405a0}, 0x32de3622c8c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972268013Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972268138Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de362405a0?}, 0x32de3619eae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972268263Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972268388Z net/http.serverHandler.ServeHTTP({0x32de36222340?}, {0x5ac998?, 0x32de362405a0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972268513Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.97226993Z net/http.(*conn).serve(0x32de36218630, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972270055Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972270513Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.972270722Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972935472Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:44604: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972935972Z goroutine 24 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972936388Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972936763Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972936888Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972936972Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972937097Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972937555Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972937805Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a54403c0}, 0x5965a542c780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.97293793Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972938222Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a54403c0?}, 0x39f8bf02?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972938347Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972938472Z net/http.(*ServeMux).ServeHTTP(0x5965a53c9a18?, {0x5ac998, 0x5965a54403c0}, 0x5965a542c780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972938597Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939097Z main.accessLog.func1({0x5ac998, 0x5965a54403c0}, 0x5965a542c780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939263Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939347Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a54403c0?}, 0x5965a53c9ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939597Z net/http.serverHandler.ServeHTTP({0x5965a5422240?}, {0x5ac998?, 0x5965a54403c0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972939722Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972940472Z net/http.(*conn).serve(0x5965a54183f0, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972940597Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972945138Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.972945263Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97305493Z 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47402: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973055263Z goroutine 28 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973055513Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973055638Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973055888Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973055972Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056097Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056347Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056638Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056722Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056847Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9807122d0?}, 0x39f84691?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973056972Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057097Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057222Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057638Z main.accessLog.func1({0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057763Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057888Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9807122d0?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973057972Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973058097Z net/http.serverHandler.ServeHTTP({0x13f980616480?}, {0x5ac998?, 0x13f9807122d0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97305818Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973058555Z net/http.(*conn).serve(0x13f98060a7e0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.97305868Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973059097Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.973059222Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:25.990295013Z {"time":"2026-12-07T17:03:25.99011493Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:25.990397472Z {"time":"2026-12-07T17:03:25.990246263Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:25.990535347Z {"time":"2026-12-07T17:03:25.990496972Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.009340305Z {"time":"2026-12-07T17:03:26.009117638Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1009","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.00934568Z {"time":"2026-12-07T17:03:26.009049763Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1009","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.010823138Z {"time":"2026-12-07T17:03:26.00943918Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1009","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.03045618Z {"time":"2026-12-07T17:03:26.030040305Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1010","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.031188763Z {"time":"2026-12-07T17:03:26.031004555Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1010","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.031214472Z {"time":"2026-12-07T17:03:26.03062743Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1010","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.049884472Z {"time":"2026-12-07T17:03:26.049736055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1011","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.049919722Z {"time":"2026-12-07T17:03:26.049510805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1011","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.050144013Z {"time":"2026-12-07T17:03:26.050067472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1011","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.06872293Z {"time":"2026-12-07T17:03:26.06847968Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.068727763Z {"time":"2026-12-07T17:03:26.06847968Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.068731888Z {"time":"2026-12-07T17:03:26.068488847Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.084774972Z {"time":"2026-12-07T17:03:26.084615847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1012","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.084779222Z {"time":"2026-12-07T17:03:26.084618847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1012","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.084954055Z {"time":"2026-12-07T17:03:26.084852222Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1012","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104948722Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47418: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10495043Z goroutine 29 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104951263Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104951388Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104952055Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10495218Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104952597Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104952847Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104954597Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626a50}, 0x13f980621040)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104954722Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104955263Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626a50?}, 0x62ca442?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104955388Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104955513Z net/http.(*ServeMux).ServeHTTP(0x13f9805b5a18?, {0x5ac998, 0x13f980626a50}, 0x13f980621040)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10495593Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104957388Z main.accessLog.func1({0x5ac998, 0x13f980626a50}, 0x13f980621040)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104957763Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104958222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626a50?}, 0x13f9805b5ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104958305Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104958722Z net/http.serverHandler.ServeHTTP({0x13f980616500?}, {0x5ac998?, 0x13f980626a50?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104958847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104959763Z net/http.(*conn).serve(0x13f98060a870, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104959888Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104960013Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.104960472Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104968472Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44606: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104968597Z goroutine 43 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104968722Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104968805Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10496893Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104969347Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104969472Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104969597Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104969972Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5440780}, 0x5965a542cb40)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104970347Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104970472Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5440780?}, 0x62ccc9f?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104970597Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104971055Z net/http.(*ServeMux).ServeHTTP(0x5965a54c5a18?, {0x5ac998, 0x5965a5440780}, 0x5965a542cb40)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10497118Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104971347Z main.accessLog.func1({0x5ac998, 0x5965a5440780}, 0x5965a542cb40)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104971472Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104971888Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5440780?}, 0x5965a54c5ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104972263Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104972638Z net/http.serverHandler.ServeHTTP({0x5965a5516340?}, {0x5ac998?, 0x5965a5440780?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104972763Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104972888Z net/http.(*conn).serve(0x5965a55066c0, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104973013Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104973138Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.104973263Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106215638Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57134: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10621693Z goroutine 41 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106217763Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106217847Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106218222Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106218347Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10621843Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106219388Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220347Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36312870}, 0x32de36302dc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220472Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220597Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36312870?}, 0x62e68e5?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220722Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220847Z net/http.(*ServeMux).ServeHTTP(0x32de3629da18?, {0x5ac998, 0x32de36312870}, 0x32de36302dc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106220972Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106221513Z main.accessLog.func1({0x5ac998, 0x32de36312870}, 0x32de36302dc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106221638Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106221763Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36312870?}, 0x32de3629dae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106221847Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106222013Z net/http.serverHandler.ServeHTTP({0x32de36316100?}, {0x5ac998?, 0x32de36312870?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106222097Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106223305Z net/http.(*conn).serve(0x32de363063f0, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10622343Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106223847Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.106223972Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107205638Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47426: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107210513Z goroutine 41 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107211597Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107211805Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107212222Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107212305Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10721243Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10721368Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107215513Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107215638Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107215805Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626b40?}, 0x661d284?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107222388Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107222513Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107222638Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107223472Z main.accessLog.func1({0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107223597Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107223722Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626b40?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107223972Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107224097Z net/http.serverHandler.ServeHTTP({0x13f9807160c0?}, {0x5ac998?, 0x13f980626b40?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107224222Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107226055Z net/http.(*conn).serve(0x13f9807063f0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10722618Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.107226555Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.10722668Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107231388Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57142: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107231555Z goroutine 30 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10723168Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107231805Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10723193Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232013Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232138Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232555Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232722Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36312960}, 0x32de3622cdc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232847Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107232972Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36312960?}, 0x660b2c1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233097Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233222Z net/http.(*ServeMux).ServeHTTP(0x32de3619ea18?, {0x5ac998, 0x32de36312960}, 0x32de3622cdc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233347Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233472Z main.accessLog.func1({0x5ac998, 0x32de36312960}, 0x32de3622cdc0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233597Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233722Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36312960?}, 0x32de3619eae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107233805Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.10723393Z net/http.serverHandler.ServeHTTP({0x32de36222440?}, {0x5ac998?, 0x32de36312960?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107234013Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107234513Z net/http.(*conn).serve(0x32de36218900, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107234638Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107235097Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.107235222Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10739618Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44614: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107396638Z goroutine 47 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10739693Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10739743Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107397555Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107397763Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107397888Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107398347Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107399222Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5440870}, 0x5965a5502f00)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107399347Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107399597Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5440870?}, 0x6610c70?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107400013Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107400388Z net/http.(*ServeMux).ServeHTTP(0x5965a5576a18?, {0x5ac998, 0x5965a5440870}, 0x5965a5502f00)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107400472Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107401055Z main.accessLog.func1({0x5ac998, 0x5965a5440870}, 0x5965a5502f00)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10740118Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107401638Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5440870?}, 0x5965a5576ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107401763Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107401847Z net/http.serverHandler.ServeHTTP({0x5965a5516400?}, {0x5ac998?, 0x5965a5440870?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107401972Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107402638Z net/http.(*conn).serve(0x5965a5506900, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107403055Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.10740318Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.107403305Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.123616513Z {"time":"2026-12-07T17:03:26.123452222Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.12362118Z {"time":"2026-12-07T17:03:26.123452263Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.12362593Z {"time":"2026-12-07T17:03:26.123587347Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.139964888Z {"time":"2026-12-07T17:03:26.139768972Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1013","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.139970722Z {"time":"2026-12-07T17:03:26.13974193Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1013","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.139972847Z {"time":"2026-12-07T17:03:26.13974193Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1013","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.159279097Z {"time":"2026-12-07T17:03:26.159004097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1014","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.159284138Z {"time":"2026-12-07T17:03:26.158944472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1014","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.15934668Z {"time":"2026-12-07T17:03:26.159192972Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1014","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.178173847Z {"time":"2026-12-07T17:03:26.177960097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1015","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.178216805Z {"time":"2026-12-07T17:03:26.177178513Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1015","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.178239972Z {"time":"2026-12-07T17:03:26.178065597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1015","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.19913243Z {"time":"2026-12-07T17:03:26.198983055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1016","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.199204555Z {"time":"2026-12-07T17:03:26.198820139Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1016","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.199208055Z {"time":"2026-12-07T17:03:26.198820055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1016","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.222102847Z {"time":"2026-12-07T17:03:26.220591097Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.223112597Z {"time":"2026-12-07T17:03:26.223034889Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.223203097Z {"time":"2026-12-07T17:03:26.222868847Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240825222Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47438: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240827014Z goroutine 51 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240827972Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240828097Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240828514Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240829097Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240829805Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240830597Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240831597Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240832055Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240832472Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805ae960?}, 0xe4ca467?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240832639Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240833055Z net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24083318Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240834805Z main.accessLog.func1({0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24083493Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240835347Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805ae960?}, 0x13f9805b9ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240835472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240835597Z net/http.serverHandler.ServeHTTP({0x13f980616640?}, {0x5ac998?, 0x13f9805ae960?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240836055Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240837305Z net/http.(*conn).serve(0x13f98060abd0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24083743Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24083768Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.240837805Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241139055Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57150: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241140264Z goroutine 47 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241140514Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241140722Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241140847Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241141389Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241141764Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241142597Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241150305Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36312d20}, 0x32de363032c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24115043Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241150555Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36312d20?}, 0xe4cbc2a?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24115068Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24115093Z net/http.(*ServeMux).ServeHTTP(0x32de3629da18?, {0x5ac998, 0x32de36312d20}, 0x32de363032c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241151055Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241152014Z main.accessLog.func1({0x5ac998, 0x32de36312d20}, 0x32de363032c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241152347Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241152472Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36312d20?}, 0x32de3629dae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241152847Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241153055Z net/http.serverHandler.ServeHTTP({0x32de36316280?}, {0x5ac998?, 0x32de36312d20?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241153222Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241155014Z net/http.(*conn).serve(0x32de36306750, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241155139Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241155264Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.241155347Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241579514Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44620: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241580472Z goroutine 48 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241580764Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241580889Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241581264Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24158168Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241582097Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241583472Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241583764Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a54bc780}, 0x5965a535a780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241583889Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241584305Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a54bc780?}, 0xe531772?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24158443Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241584889Z net/http.(*ServeMux).ServeHTTP(0x5965a54c3a18?, {0x5ac998, 0x5965a54bc780}, 0x5965a535a780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241585014Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241585639Z main.accessLog.func1({0x5ac998, 0x5965a54bc780}, 0x5965a535a780)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241585764Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241585847Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a54bc780?}, 0x5965a54c3ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241586264Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241586722Z net/http.serverHandler.ServeHTTP({0x5965a5516480?}, {0x5ac998?, 0x5965a54bc780?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241586847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241587555Z net/http.(*conn).serve(0x5965a5506990, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24158768Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.241587805Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24158793Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242417722Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57156: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242418722Z goroutine 66 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242419222Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24241943Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242419555Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242419722Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242420389Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242420639Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242421347Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36240c30}, 0x32de3622d2c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242421472Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242421889Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36240c30?}, 0xe6cf3e3?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242422014Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24242243Z net/http.(*ServeMux).ServeHTTP(0x32de3619fa18?, {0x5ac998, 0x32de36240c30}, 0x32de3622d2c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242422555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242423305Z main.accessLog.func1({0x5ac998, 0x32de36240c30}, 0x32de3622d2c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242423722Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24242418Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36240c30?}, 0x32de3619fae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242424264Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.24242443Z net/http.serverHandler.ServeHTTP({0x32de36222500?}, {0x5ac998?, 0x32de36240c30?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242424805Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242425972Z net/http.(*conn).serve(0x32de36218b40, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242426097Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242426514Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.242426639Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24251093Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47444: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242512555Z goroutine 45 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24251343Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242513847Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242513972Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242514055Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242514764Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242515597Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242516347Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242516472Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24251693Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805aea50?}, 0xe72ab44?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242517389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242517847Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.24251793Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242518764Z main.accessLog.func1({0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242519222Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242519347Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805aea50?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242519472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242520472Z net/http.serverHandler.ServeHTTP({0x13f9807161c0?}, {0x5ac998?, 0x13f9805aea50?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242520555Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242521472Z net/http.(*conn).serve(0x13f980706630, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242521889Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242522014Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.242522139Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242527805Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44636: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242528264Z goroutine 52 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242528347Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242528472Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24252893Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242529055Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24252918Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242529305Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242529722Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5512d20}, 0x5965a5503400)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242530139Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242530597Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5512d20?}, 0xe7113b7?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.24253068Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242530847Z net/http.(*ServeMux).ServeHTTP(0x5965a5577a18?, {0x5ac998, 0x5965a5512d20}, 0x5965a5503400)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531222Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531347Z main.accessLog.func1({0x5ac998, 0x5965a5512d20}, 0x5965a5503400)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531514Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531639Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5512d20?}, 0x5965a5577ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531722Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531889Z net/http.serverHandler.ServeHTTP({0x5965a5516540?}, {0x5ac998?, 0x5965a5512d20?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242531972Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242532097Z net/http.(*conn).serve(0x5965a5506bd0, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242532222Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242532347Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.242532764Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.260677639Z {"time":"2026-12-07T17:03:26.260456305Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.260680722Z {"time":"2026-12-07T17:03:26.260456264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.26068193Z {"time":"2026-12-07T17:03:26.260456264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.277988889Z {"time":"2026-12-07T17:03:26.277786805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1017","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.27847843Z {"time":"2026-12-07T17:03:26.278310639Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1017","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.278844472Z {"time":"2026-12-07T17:03:26.278607555Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1017","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.298400097Z {"time":"2026-12-07T17:03:26.298076139Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1018","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.298414722Z {"time":"2026-12-07T17:03:26.297978597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1018","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.298418597Z {"time":"2026-12-07T17:03:26.297978597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1018","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.320397847Z {"time":"2026-12-07T17:03:26.320032139Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1019","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.320412597Z {"time":"2026-12-07T17:03:26.319860805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1019","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.320434139Z {"time":"2026-12-07T17:03:26.319681014Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1019","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.342786639Z {"time":"2026-12-07T17:03:26.342678722Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1020","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.342792639Z {"time":"2026-12-07T17:03:26.342679264Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1020","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.34301268Z {"time":"2026-12-07T17:03:26.34293243Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1020","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365136264Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57158: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365138555Z goroutine 52 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365139472Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365140222Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365140389Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365140847Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365140972Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365141514Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365142014Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44646: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365143222Z goroutine 12 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365143764Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365143889Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365144055Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36514418Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365144639Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365145139Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365145972Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5512ff0}, 0x5965a55037c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365546764Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365547347Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5512ff0?}, 0x15bc203b?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36554793Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36554818Z net/http.(*ServeMux).ServeHTTP(0x5965a54c3a18?, {0x5ac998, 0x5965a5512ff0}, 0x5965a55037c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365548555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365549514Z main.accessLog.func1({0x5ac998, 0x5965a5512ff0}, 0x5965a55037c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365549805Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365550055Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5512ff0?}, 0x5965a54c3ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365550305Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365550555Z net/http.serverHandler.ServeHTTP({0x5965a53e4480?}, {0x5ac998?, 0x5965a5512ff0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365550764Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365551055Z net/http.(*conn).serve(0x5965a54aa510, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365551305Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365551889Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.365552097Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36571018Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36240f00}, 0x32de3622d680)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365727264Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365727555Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36240f00?}, 0x15bbe76e?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36572818Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36572843Z net/http.(*ServeMux).ServeHTTP(0x32de3629da18?, {0x5ac998, 0x32de36240f00}, 0x32de3622d680)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365728639Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365729014Z main.accessLog.func1({0x5ac998, 0x32de36240f00}, 0x32de3622d680)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365729264Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365729805Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36240f00?}, 0x32de3629dae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365730055Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365730264Z net/http.serverHandler.ServeHTTP({0x32de36316380?}, {0x5ac998?, 0x32de36240f00?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365730472Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365731055Z net/http.(*conn).serve(0x32de36306a20, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365731264Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365731764Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.365732014Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365734472Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47460: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365734972Z goroutine 46 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365735139Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365735347Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365735514Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365735722Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365735889Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365736389Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365736639Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365736847Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365737055Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626ff0?}, 0x15bd7bba?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365737222Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36573743Z net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365737597Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365737847Z main.accessLog.func1({0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365738014Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365738222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626ff0?}, 0x13f9805b9ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36573843Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365738639Z net/http.serverHandler.ServeHTTP({0x13f980556580?}, {0x5ac998?, 0x13f980626ff0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365738805Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365739305Z net/http.(*conn).serve(0x13f9807066c0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36573968Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365739889Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.365740097Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366506597Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47464: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366508139Z goroutine 68 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366508764Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366508972Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366509805Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366510014Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366510305Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366510805Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36651143Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36651193Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366512472Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805aee10?}, 0x15d6ee89?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366512889Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366513389Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366513889Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366514555Z main.accessLog.func1({0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366514764Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366515264Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805aee10?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36651543Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366515639Z net/http.serverHandler.ServeHTTP({0x13f980556680?}, {0x5ac998?, 0x13f9805aee10?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366515847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366516722Z net/http.(*conn).serve(0x13f98059c900, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36651693Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.36651743Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.366517639Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366521722Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44662: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36652193Z goroutine 16 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366522139Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366522305Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366522472Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36652268Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366522847Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366523055Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366523264Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a54bcb40}, 0x5965a535ac80)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366523764Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366523972Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a54bcb40?}, 0x15d4ba92?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366524139Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366524347Z net/http.(*ServeMux).ServeHTTP(0x5965a53cda18?, {0x5ac998, 0x5965a54bcb40}, 0x5965a535ac80)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366524514Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366524722Z main.accessLog.func1({0x5ac998, 0x5965a54bcb40}, 0x5965a535ac80)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36652493Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366525139Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a54bcb40?}, 0x5965a53cdae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366525305Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366525514Z net/http.serverHandler.ServeHTTP({0x5965a53e4580?}, {0x5ac998?, 0x5965a54bcb40?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.36652568Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366525889Z net/http.(*conn).serve(0x5965a54aa750, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366526055Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366526555Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.366526764Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368577805Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57164: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368579972Z goroutine 56 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368581014Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36858143Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368581555Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368581639Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368581764Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368583139Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368584139Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36240ff0}, 0x32de363037c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368584305Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368584514Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36240ff0?}, 0x15f5a748?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36858493Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368585097Z net/http.(*ServeMux).ServeHTTP(0x32de3619ea18?, {0x5ac998, 0x32de36240ff0}, 0x32de363037c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36858518Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.36858643Z main.accessLog.func1({0x5ac998, 0x32de36240ff0}, 0x32de363037c0)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368586597Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368586722Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36240ff0?}, 0x32de3619eae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368586847Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368586972Z net/http.serverHandler.ServeHTTP({0x32de36316480?}, {0x5ac998?, 0x32de36240ff0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368587097Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368588347Z net/http.(*conn).serve(0x32de36306c60, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368588805Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368589514Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.368589639Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.384827722Z {"time":"2026-12-07T17:03:26.38462393Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.384861597Z {"time":"2026-12-07T17:03:26.384456389Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.385052597Z {"time":"2026-12-07T17:03:26.385014014Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.402329639Z {"time":"2026-12-07T17:03:26.402133347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1021","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.402333805Z {"time":"2026-12-07T17:03:26.40214093Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1021","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.402366722Z {"time":"2026-12-07T17:03:26.402278889Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1021","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.422311222Z {"time":"2026-12-07T17:03:26.422055805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.422313014Z {"time":"2026-12-07T17:03:26.422059264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.422316347Z {"time":"2026-12-07T17:03:26.422058972Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.43928068Z {"time":"2026-12-07T17:03:26.439069389Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1022","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.439317764Z {"time":"2026-12-07T17:03:26.438986764Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1022","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.439340264Z {"time":"2026-12-07T17:03:26.438838597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1022","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.458517889Z {"time":"2026-12-07T17:03:26.458195514Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1023","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.45860243Z {"time":"2026-12-07T17:03:26.45840893Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1023","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.458614847Z {"time":"2026-12-07T17:03:26.458296472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1023","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.476908805Z {"time":"2026-12-07T17:03:26.476844514Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1024","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.47691168Z {"time":"2026-12-07T17:03:26.476792764Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1024","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.476913597Z {"time":"2026-12-07T17:03:26.476750347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1024","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498639055Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44674: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498641347Z goroutine 57 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498641889Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498642014Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498642389Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498642514Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49864268Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49864343Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498645597Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a55133b0}, 0x5965a5503cc0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498645764Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498645972Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a55133b0?}, 0x1db4f602?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498646139Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498646305Z net/http.(*ServeMux).ServeHTTP(0x5965a54c3a18?, {0x5ac998, 0x5965a55133b0}, 0x5965a5503cc0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49864643Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49864893Z main.accessLog.func1({0x5ac998, 0x5965a55133b0}, 0x5965a5503cc0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498649139Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498649264Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a55133b0?}, 0x5965a54c3ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498649389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498649555Z net/http.serverHandler.ServeHTTP({0x5965a5516640?}, {0x5ac998?, 0x5965a55133b0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49864968Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498651139Z net/http.(*conn).serve(0x5965a5506ea0, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498651264Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49865143Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.498651597Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498655555Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57178: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656014Z goroutine 57 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656139Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656305Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49865643Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656555Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656722Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498656889Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498657055Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de362412c0}, 0x32de3622da40)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49865718Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498657347Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de362412c0?}, 0x1db48490?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498657472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498657639Z net/http.(*ServeMux).ServeHTTP(0x32de36405a18?, {0x5ac998, 0x32de362412c0}, 0x32de3622da40)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498657764Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49865793Z main.accessLog.func1({0x5ac998, 0x32de362412c0}, 0x32de3622da40)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658097Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de362412c0?}, 0x32de36405ae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658347Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658514Z net/http.serverHandler.ServeHTTP({0x32de36316500?}, {0x5ac998?, 0x32de362412c0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658639Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498658847Z net/http.(*conn).serve(0x32de36306cf0, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498659055Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498659222Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.498659347Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663014Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47474: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663139Z goroutine 57 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663305Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49866343Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663597Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663722Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498663847Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664014Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49866418Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664305Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664472Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806273b0?}, 0x1db3fb5b?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664597Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664722Z net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664847Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498664972Z main.accessLog.func1({0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665139Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665264Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806273b0?}, 0x13f9805b9ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665514Z net/http.serverHandler.ServeHTTP({0x13f980616700?}, {0x5ac998?, 0x13f9806273b0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665639Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498665805Z net/http.(*conn).serve(0x13f98060af30, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49866593Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.498666055Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49866618Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499003722Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57182: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499004722Z goroutine 75 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499005597Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499005764Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499005889Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499006014Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49900618Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49900693Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499007639Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de362413b0}, 0x32de3622db80)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499007805Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499007972Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de362413b0?}, 0x1dbcc314?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499008139Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499008305Z net/http.(*ServeMux).ServeHTTP(0x32de3619ea18?, {0x5ac998, 0x32de362413b0}, 0x32de3622db80)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49900843Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499009555Z main.accessLog.func1({0x5ac998, 0x32de362413b0}, 0x32de3622db80)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499009722Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499009889Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de362413b0?}, 0x32de3619eae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499010014Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499010139Z net/http.serverHandler.ServeHTTP({0x32de36222640?}, {0x5ac998?, 0x32de362413b0?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499010264Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499011389Z net/http.(*conn).serve(0x32de36219050, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499011514Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.49901168Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.499011805Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499090472Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44688: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499092097Z goroutine 62 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499092389Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499092514Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49909293Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499093055Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499093472Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499093972Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499094972Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a55134a0}, 0x5965a55e6000)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499095139Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499095305Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a55134a0?}, 0x1dbcf659?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499095472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499095639Z net/http.(*ServeMux).ServeHTTP(0x5965a5577a18?, {0x5ac998, 0x5965a55134a0}, 0x5965a55e6000)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499095764Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499096639Z main.accessLog.func1({0x5ac998, 0x5965a55134a0}, 0x5965a55e6000)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499097097Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499097222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a55134a0?}, 0x5965a5577ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499097389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499097555Z net/http.serverHandler.ServeHTTP({0x5965a5516780?}, {0x5ac998?, 0x5965a55134a0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.49909768Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499098472Z net/http.(*conn).serve(0x5965a5507170, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499098722Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499099139Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.499099305Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499342639Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47476: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499343389Z goroutine 73 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499343639Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499343805Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499343972Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499344222Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499344347Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499344639Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49934493Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499345139Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499345264Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805af1d0?}, 0x1dc08910?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499345389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499345555Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49934568Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499346097Z main.accessLog.func1({0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499346264Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49934643Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805af1d0?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499346555Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.49934668Z net/http.serverHandler.ServeHTTP({0x13f980556740?}, {0x5ac998?, 0x13f9805af1d0?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499346847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499347055Z net/http.(*conn).serve(0x13f98059cbd0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499347222Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499347639Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.499347764Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.515703055Z {"time":"2026-12-07T17:03:26.515604889Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.515711847Z {"time":"2026-12-07T17:03:26.515699722Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.515751347Z {"time":"2026-12-07T17:03:26.515713264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.538765639Z {"time":"2026-12-07T17:03:26.53868818Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1025","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.538771055Z {"time":"2026-12-07T17:03:26.538751389Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1025","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.538807389Z {"time":"2026-12-07T17:03:26.538776347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1025","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.558084264Z {"time":"2026-12-07T17:03:26.557943055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.558094264Z {"time":"2026-12-07T17:03:26.55793168Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.558098514Z {"time":"2026-12-07T17:03:26.558083639Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.584186555Z {"time":"2026-12-07T17:03:26.583105222Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.584238014Z {"time":"2026-12-07T17:03:26.584035764Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.584318472Z {"time":"2026-12-07T17:03:26.583105305Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.609837222Z {"time":"2026-12-07T17:03:26.609554847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.610046389Z {"time":"2026-12-07T17:03:26.609300264Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.61007443Z {"time":"2026-12-07T17:03:26.608607264Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.632948347Z {"time":"2026-12-07T17:03:26.632492097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.63295368Z {"time":"2026-12-07T17:03:26.632459805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.632958555Z {"time":"2026-12-07T17:03:26.632427014Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651676222Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:57188: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651679097Z goroutine 14 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65167968Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651679764Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65168018Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651680305Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65168043Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65168093Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682014Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36241680}, 0x32de363f2140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682139Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682264Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36241680?}, 0x26d4f1e4?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682389Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682597Z net/http.(*ServeMux).ServeHTTP(0x32de3629fa18?, {0x5ac998, 0x32de36241680}, 0x32de363f2140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651682722Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65168393Z main.accessLog.func1({0x5ac998, 0x32de36241680}, 0x32de363f2140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651684055Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651684222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36241680?}, 0x32de3629fae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651684347Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651684472Z net/http.serverHandler.ServeHTTP({0x32de361ba5c0?}, {0x5ac998?, 0x32de36241680?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651684555Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651685472Z net/http.(*conn).serve(0x32de36280630, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651685597Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651686264Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.651686389Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651697555Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:44696: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651697972Z goroutine 70 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651698097Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651698222Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651698347Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.65169843Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651698555Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.65169868Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651698805Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a5513770}, 0x5965a55e63c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651699222Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651699347Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5513770?}, 0x26d0364d?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651699472Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.65169993Z net/http.(*ServeMux).ServeHTTP(0x5965a54c7a18?, {0x5ac998, 0x5965a5513770}, 0x5965a55e63c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700014Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.65170018Z main.accessLog.func1({0x5ac998, 0x5965a5513770}, 0x5965a55e63c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700347Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700472Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5513770?}, 0x5965a54c7ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700597Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700722Z net/http.serverHandler.ServeHTTP({0x5965a53e4640?}, {0x5ac998?, 0x5965a5513770?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651700847Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651701014Z net/http.(*conn).serve(0x5965a54aaa20, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651701139Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651701264Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.651702264Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65171543Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47492: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651723305Z goroutine 62 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651724347Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651724472Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65172493Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651725055Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651725139Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65172568Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651730555Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651731264Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651731847Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980627770?}, 0x26cd3036?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651732014Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65173243Z net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651732555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651746055Z main.accessLog.func1({0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65174643Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651746639Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980627770?}, 0x13f9805b9ae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651747097Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651747555Z net/http.serverHandler.ServeHTTP({0x13f980616840?}, {0x5ac998?, 0x13f980627770?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65174768Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651750139Z net/http.(*conn).serve(0x13f98060b200, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651750264Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.651750389Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65175093Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652934347Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:53760: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652935639Z goroutine 63 [running]:
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652936097Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652936347Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652936805Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652937889Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652938055Z main.(*server).total(...)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652938764Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652939639Z main.(*server).getOrder(0x32de361ba2c0, {0x5ac998, 0x32de36313590}, 0x32de3637c140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652940139Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652940555Z net/http.HandlerFunc.ServeHTTP(0x32de361f20c0?, {0x5ac998?, 0x32de36313590?}, 0x26e7cff8?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652940722Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652941139Z net/http.(*ServeMux).ServeHTTP(0x32de36355a18?, {0x5ac998, 0x32de36313590}, 0x32de3637c140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652941555Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652942472Z main.accessLog.func1({0x5ac998, 0x32de36313590}, 0x32de3637c140)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652942639Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652943055Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x32de36313590?}, 0x32de36355ae0?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652943222Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652943347Z net/http.serverHandler.ServeHTTP({0x32de36316640?}, {0x5ac998?, 0x32de36313590?}, 0x1?)
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652943514Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652944097Z net/http.(*conn).serve(0x32de36307050, {0x5ace18, 0x32de362b0120})
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652944264Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.65294443Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.652944555Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652947555Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:49352: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652947722Z goroutine 74 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652947847Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652947972Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652948139Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652948347Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.65294843Z main.(*server).total(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652948805Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652948972Z main.(*server).getOrder(0x5965a53e42c0, {0x5ac998, 0x5965a54bd1d0}, 0x5965a535b540)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652949097Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652949222Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a54bd1d0?}, 0x26e6e809?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652949347Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652949514Z net/http.(*ServeMux).ServeHTTP(0x5965a53cda18?, {0x5ac998, 0x5965a54bd1d0}, 0x5965a535b540)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652949639Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652950097Z main.accessLog.func1({0x5ac998, 0x5965a54bd1d0}, 0x5965a535b540)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652950514Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652950639Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a54bd1d0?}, 0x5965a53cdae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652950764Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652950972Z net/http.serverHandler.ServeHTTP({0x5965a53e4740?}, {0x5ac998?, 0x5965a54bd1d0?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652951097Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652951514Z net/http.(*conn).serve(0x5965a54aac60, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652951639Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652951764Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.652951889Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653391847Z 2026/12/07 17:03:26 http: panic serving 127.0.0.1:59466: runtime error: invalid memory address or nil pointer dereference
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653395389Z goroutine 78 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653396805Z net/http.(*conn).serve.func1()
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65339718Z 	net/http/server.go:1963 +0xac
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653397514Z panic({0x56f9c8?, 0x5f0900?})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65339768Z 	runtime/panic.go:859 +0x120
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653397805Z main.(*server).total(...)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653398264Z 	example.com/orders/cmd/orders/main.go:61
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653400222Z main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653400389Z 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653400514Z net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805af590?}, 0x26efdcad?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653401055Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65340118Z net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653401305Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653402972Z main.accessLog.func1({0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65340368Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65340443Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805af590?}, 0x13f98053bae0?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653404972Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653405055Z net/http.serverHandler.ServeHTTP({0x13f980556840?}, {0x5ac998?, 0x13f9805af590?}, 0x1?)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65340518Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653406389Z net/http.(*conn).serve(0x13f98059cea0, {0x5ace18, 0x13f9805cc120})
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653406555Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.653407055Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.65340718Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.671919264Z {"time":"2026-12-07T17:03:26.671705222Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.67248643Z {"time":"2026-12-07T17:03:26.672015305Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.67252818Z {"time":"2026-12-07T17:03:26.672373097Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.689072972Z {"time":"2026-12-07T17:03:26.688827597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.689121014Z {"time":"2026-12-07T17:03:26.688761472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.689122472Z {"time":"2026-12-07T17:03:26.688761472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.706549139Z {"time":"2026-12-07T17:03:26.706322264Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.706552972Z {"time":"2026-12-07T17:03:26.706322347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.706583597Z {"time":"2026-12-07T17:03:26.706521847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.723812555Z {"time":"2026-12-07T17:03:26.723561389Z","level":"INFO","msg":"import queued","lines":2}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.723814139Z {"time":"2026-12-07T17:03:26.723600097Z","level":"INFO","msg":"request","method":"POST","path":"/import","query":"","ms":0}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.723814555Z {"time":"2026-12-07T17:03:26.723697472Z","level":"INFO","msg":"order imported","id":"1101"}
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728132972Z panic: runtime error: index out of range [2] with length 2
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728133472Z 
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728134555Z goroutine 7 [running]:
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728137347Z main.(*server).importWorker(0x13f9805562c0)
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728137472Z 	example.com/orders/cmd/orders/main.go:84 +0x314
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728137639Z created by main.main in goroutine 1
+[pod/orders-7d4b9c-2xkqp/orders] 2026-12-07T17:03:26.728144055Z 	example.com/orders/cmd/orders/main.go:114 +0x224
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.746453639Z {"time":"2026-12-07T17:03:26.743205139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.748146889Z {"time":"2026-12-07T17:03:26.74751868Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.74860093Z {"time":"2026-12-07T17:03:26.748429514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.748601514Z {"time":"2026-12-07T17:03:26.748451972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.748601847Z {"time":"2026-12-07T17:03:26.748526597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.748602389Z {"time":"2026-12-07T17:03:26.748562847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.748602514Z {"time":"2026-12-07T17:03:26.74859143Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752094764Z {"time":"2026-12-07T17:03:26.748617555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752095472Z {"time":"2026-12-07T17:03:26.748645389Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752095722Z {"time":"2026-12-07T17:03:26.748696222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752095889Z {"time":"2026-12-07T17:03:26.74871718Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752096097Z {"time":"2026-12-07T17:03:26.74875268Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752096347Z {"time":"2026-12-07T17:03:26.748824972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752096555Z {"time":"2026-12-07T17:03:26.748833139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752096764Z {"time":"2026-12-07T17:03:26.748859972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752097014Z {"time":"2026-12-07T17:03:26.74888443Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75209718Z {"time":"2026-12-07T17:03:26.748886722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752097389Z {"time":"2026-12-07T17:03:26.748915139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752097597Z {"time":"2026-12-07T17:03:26.748943264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752097805Z {"time":"2026-12-07T17:03:26.748912764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752098014Z {"time":"2026-12-07T17:03:26.748989555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752119555Z {"time":"2026-12-07T17:03:26.749022347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75211993Z {"time":"2026-12-07T17:03:26.749049347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212018Z {"time":"2026-12-07T17:03:26.749078347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752120347Z {"time":"2026-12-07T17:03:26.749102555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752120555Z {"time":"2026-12-07T17:03:26.749127555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752120764Z {"time":"2026-12-07T17:03:26.749184055Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212093Z {"time":"2026-12-07T17:03:26.74919243Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752121139Z {"time":"2026-12-07T17:03:26.749217097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752121347Z {"time":"2026-12-07T17:03:26.74925018Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752121514Z {"time":"2026-12-07T17:03:26.74928543Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752121722Z {"time":"2026-12-07T17:03:26.749318597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212193Z {"time":"2026-12-07T17:03:26.749345347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752122139Z {"time":"2026-12-07T17:03:26.74937493Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752122347Z {"time":"2026-12-07T17:03:26.749352222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752122514Z {"time":"2026-12-07T17:03:26.749396639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752122722Z {"time":"2026-12-07T17:03:26.749424139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212293Z {"time":"2026-12-07T17:03:26.749434347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752123139Z {"time":"2026-12-07T17:03:26.749455764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752123305Z {"time":"2026-12-07T17:03:26.749458805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752123514Z {"time":"2026-12-07T17:03:26.749479014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752123722Z {"time":"2026-12-07T17:03:26.749501139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752123889Z {"time":"2026-12-07T17:03:26.749504264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752124097Z {"time":"2026-12-07T17:03:26.749519347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752124305Z {"time":"2026-12-07T17:03:26.749539305Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752124472Z {"time":"2026-12-07T17:03:26.749542597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212468Z {"time":"2026-12-07T17:03:26.74985368Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752124889Z {"time":"2026-12-07T17:03:26.749872514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752125055Z {"time":"2026-12-07T17:03:26.74988143Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752125264Z {"time":"2026-12-07T17:03:26.749886847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752125472Z {"time":"2026-12-07T17:03:26.749923639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212568Z {"time":"2026-12-07T17:03:26.749936722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752125847Z {"time":"2026-12-07T17:03:26.749968055Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752126055Z {"time":"2026-12-07T17:03:26.750667264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752126264Z {"time":"2026-12-07T17:03:26.75073568Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212643Z {"time":"2026-12-07T17:03:26.750733139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752126639Z {"time":"2026-12-07T17:03:26.750932805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752126847Z {"time":"2026-12-07T17:03:26.750939722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752127014Z {"time":"2026-12-07T17:03:26.750947597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.752127222Z {"time":"2026-12-07T17:03:26.750970222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.75212743Z {"time":"2026-12-07T17:03:26.75187918Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767546805Z {"time":"2026-12-07T17:03:26.752323347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767547389Z {"time":"2026-12-07T17:03:26.752395555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767547639Z {"time":"2026-12-07T17:03:26.752558972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767795097Z {"time":"2026-12-07T17:03:26.767755764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767840972Z {"time":"2026-12-07T17:03:26.767821139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767865847Z {"time":"2026-12-07T17:03:26.767858139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767983305Z {"time":"2026-12-07T17:03:26.767891139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767983764Z {"time":"2026-12-07T17:03:26.767932389Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.767984055Z {"time":"2026-12-07T17:03:26.767970347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76804318Z {"time":"2026-12-07T17:03:26.768000722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.768043639Z {"time":"2026-12-07T17:03:26.768028305Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.768120514Z {"time":"2026-12-07T17:03:26.768104264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.768153014Z {"time":"2026-12-07T17:03:26.768135555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769477472Z {"time":"2026-12-07T17:03:26.768157555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769477889Z {"time":"2026-12-07T17:03:26.768222389Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769478139Z {"time":"2026-12-07T17:03:26.768197139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769478347Z {"time":"2026-12-07T17:03:26.768244222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769478639Z {"time":"2026-12-07T17:03:26.76826193Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769478805Z {"time":"2026-12-07T17:03:26.768281639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769479014Z {"time":"2026-12-07T17:03:26.76829718Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769479222Z {"time":"2026-12-07T17:03:26.768316014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76947943Z {"time":"2026-12-07T17:03:26.768338722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769479639Z {"time":"2026-12-07T17:03:26.768349764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769479805Z {"time":"2026-12-07T17:03:26.768356139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769480014Z {"time":"2026-12-07T17:03:26.768414264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769480222Z {"time":"2026-12-07T17:03:26.768419472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76948043Z {"time":"2026-12-07T17:03:26.768425889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769480639Z {"time":"2026-12-07T17:03:26.768439055Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769480847Z {"time":"2026-12-07T17:03:26.76844943Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769481055Z {"time":"2026-12-07T17:03:26.768476305Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76948143Z {"time":"2026-12-07T17:03:26.768479639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769481639Z {"time":"2026-12-07T17:03:26.768446722Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769481847Z {"time":"2026-12-07T17:03:26.768489222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769482014Z {"time":"2026-12-07T17:03:26.768506555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769482222Z {"time":"2026-12-07T17:03:26.768505639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76948243Z {"time":"2026-12-07T17:03:26.76833393Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769482639Z {"time":"2026-12-07T17:03:26.768529597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769482805Z {"time":"2026-12-07T17:03:26.768537764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769483014Z {"time":"2026-12-07T17:03:26.768539139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769483222Z {"time":"2026-12-07T17:03:26.768564014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769486472Z {"time":"2026-12-07T17:03:26.768582264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769487222Z {"time":"2026-12-07T17:03:26.768528555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76948743Z {"time":"2026-12-07T17:03:26.768613805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769487639Z {"time":"2026-12-07T17:03:26.768616014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769487805Z {"time":"2026-12-07T17:03:26.768630514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769488055Z {"time":"2026-12-07T17:03:26.768635389Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769488222Z {"time":"2026-12-07T17:03:26.768632555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769488555Z {"time":"2026-12-07T17:03:26.768666472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769488764Z {"time":"2026-12-07T17:03:26.768689139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769488972Z {"time":"2026-12-07T17:03:26.768695889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769489139Z {"time":"2026-12-07T17:03:26.768376222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769489347Z {"time":"2026-12-07T17:03:26.76865068Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769489555Z {"time":"2026-12-07T17:03:26.768390805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769489722Z {"time":"2026-12-07T17:03:26.768394805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76948993Z {"time":"2026-12-07T17:03:26.76840468Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769490222Z {"time":"2026-12-07T17:03:26.768594972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76949043Z {"time":"2026-12-07T17:03:26.768394847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769490597Z {"time":"2026-12-07T17:03:26.768618764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769490805Z {"time":"2026-12-07T17:03:26.768669014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769491014Z {"time":"2026-12-07T17:03:26.768806805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.76949118Z {"time":"2026-12-07T17:03:26.768818972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769491389Z {"time":"2026-12-07T17:03:26.768865639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769491597Z {"time":"2026-12-07T17:03:26.76887768Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769491847Z {"time":"2026-12-07T17:03:26.768936639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769492014Z {"time":"2026-12-07T17:03:26.768943847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769492264Z {"time":"2026-12-07T17:03:26.768970097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769989889Z {"time":"2026-12-07T17:03:26.769587222Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.769990139Z {"time":"2026-12-07T17:03:26.76997668Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770493597Z {"time":"2026-12-07T17:03:26.770404972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770493805Z {"time":"2026-12-07T17:03:26.770474597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770910764Z {"time":"2026-12-07T17:03:26.770535889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770911097Z {"time":"2026-12-07T17:03:26.770574847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770911389Z {"time":"2026-12-07T17:03:26.770578805Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77091168Z {"time":"2026-12-07T17:03:26.770617014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77091193Z {"time":"2026-12-07T17:03:26.770623097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912014Z {"time":"2026-12-07T17:03:26.770645555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912097Z {"time":"2026-12-07T17:03:26.770646055Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912222Z {"time":"2026-12-07T17:03:26.770660972Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912305Z {"time":"2026-12-07T17:03:26.770680555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912555Z {"time":"2026-12-07T17:03:26.770686555Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912639Z {"time":"2026-12-07T17:03:26.770703514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912764Z {"time":"2026-12-07T17:03:26.77070393Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770912847Z {"time":"2026-12-07T17:03:26.770716264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77091293Z {"time":"2026-12-07T17:03:26.770741097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913055Z {"time":"2026-12-07T17:03:26.77077293Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913139Z {"time":"2026-12-07T17:03:26.77078068Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913222Z {"time":"2026-12-07T17:03:26.770783889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913347Z {"time":"2026-12-07T17:03:26.77079843Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77091343Z {"time":"2026-12-07T17:03:26.770803055Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913514Z {"time":"2026-12-07T17:03:26.770825472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913639Z {"time":"2026-12-07T17:03:26.770840097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.770913722Z {"time":"2026-12-07T17:03:26.770825889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772209514Z {"time":"2026-12-07T17:03:26.771705847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772209764Z {"time":"2026-12-07T17:03:26.771715472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772209889Z {"time":"2026-12-07T17:03:26.77171993Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772209972Z {"time":"2026-12-07T17:03:26.771729472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772210055Z {"time":"2026-12-07T17:03:26.771746097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77221018Z {"time":"2026-12-07T17:03:26.771757639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772210347Z {"time":"2026-12-07T17:03:26.77176518Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772210472Z {"time":"2026-12-07T17:03:26.771774139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772211597Z {"time":"2026-12-07T17:03:26.771831764Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77221168Z {"time":"2026-12-07T17:03:26.771834514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772211805Z {"time":"2026-12-07T17:03:26.77185418Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772211889Z {"time":"2026-12-07T17:03:26.77186668Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772212014Z {"time":"2026-12-07T17:03:26.77174818Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772553264Z {"time":"2026-12-07T17:03:26.772423264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772553722Z {"time":"2026-12-07T17:03:26.772450139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772553889Z {"time":"2026-12-07T17:03:26.772453264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772553972Z {"time":"2026-12-07T17:03:26.772470347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772554097Z {"time":"2026-12-07T17:03:26.77248493Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77255418Z {"time":"2026-12-07T17:03:26.772505014Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772709889Z {"time":"2026-12-07T17:03:26.772610097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772710055Z {"time":"2026-12-07T17:03:26.772642639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772710222Z {"time":"2026-12-07T17:03:26.772657847Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772800889Z {"time":"2026-12-07T17:03:26.772783639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772801014Z {"time":"2026-12-07T17:03:26.772787347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772912722Z {"time":"2026-12-07T17:03:26.772804514Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772950597Z {"time":"2026-12-07T17:03:26.772938347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.772967889Z {"time":"2026-12-07T17:03:26.772956139Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77302693Z {"time":"2026-12-07T17:03:26.772979639Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77308118Z {"time":"2026-12-07T17:03:26.773032347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773081347Z {"time":"2026-12-07T17:03:26.773051264Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77308143Z {"time":"2026-12-07T17:03:26.773068889Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773213097Z {"time":"2026-12-07T17:03:26.773124347Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773616472Z {"time":"2026-12-07T17:03:26.773358472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773616764Z {"time":"2026-12-07T17:03:26.773386097Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773616889Z {"time":"2026-12-07T17:03:26.773443472Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.773771389Z {"time":"2026-12-07T17:03:26.773715597Z","level":"INFO","msg":"request","method":"GET","path":"/stats","query":"","ms":0}
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77377443Z fatal error: concurrent map writes
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779783139Z 
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779784347Z goroutine 321 [running]:
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785097Z internal/runtime/maps.fatal({0x2b62b8?, 0x0?})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785514Z 	runtime/panic.go:1197 +0x20
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785597Z main.(*server).count(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785722Z 	example.com/orders/cmd/orders/main.go:57
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785847Z main.(*server).stats(...)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779785972Z 	example.com/orders/cmd/orders/main.go:65
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779786555Z net/http.HandlerFunc.ServeHTTP(0x5965a549c0c0?, {0x5ac998?, 0x5965a5792870?}, 0x2e1ded1c?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779786639Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779786764Z net/http.(*ServeMux).ServeHTTP(0x5965a5989a18?, {0x5ac998, 0x5965a5792870}, 0x5965a542d2c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779786847Z 	net/http/server.go:2927 +0x194
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779787889Z main.accessLog.func1({0x5ac998, 0x5965a5792870}, 0x5965a542d2c0)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779788014Z 	example.com/orders/cmd/orders/main.go:99 +0x6c
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779794222Z net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x5965a5792870?}, 0x5965a5989ae0?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77979743Z 	net/http/server.go:2362 +0x38
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77980593Z net/http.serverHandler.ServeHTTP({0x5965a5516a00?}, {0x5ac998?, 0x5965a5792870?}, 0x1?)
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.77980918Z 	net/http/server.go:3440 +0xb0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779815639Z net/http.(*conn).serve(0x5965a5418b40, {0x5ace18, 0x5965a54da120})
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779818222Z 	net/http/server.go:2161 +0x5a0
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779821472Z created by net/http.(*Server).Serve in goroutine 1
+[pod/orders-7d4b9c-h8zvn/orders] 2026-12-07T17:03:26.779824847Z 	net/http/server.go:3608 +0x3e8
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.782584597Z {"time":"2026-12-07T17:03:26.782507014Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.79830468Z {"time":"2026-12-07T17:03:26.798213472Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.814221222Z {"time":"2026-12-07T17:03:26.814143055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.83259893Z {"time":"2026-12-07T17:03:26.832286014Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.854438875Z {"time":"2026-12-07T17:03:26.8542455Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.875469958Z {"time":"2026-12-07T17:03:26.875353416Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.897751666Z {"time":"2026-12-07T17:03:26.897631958Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1006","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.917591416Z {"time":"2026-12-07T17:03:26.917494875Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.935242583Z {"time":"2026-12-07T17:03:26.935147875Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1007","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.95479725Z {"time":"2026-12-07T17:03:26.954480958Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1008","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.971988583Z {"time":"2026-12-07T17:03:26.971742875Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1009","query":"","ms":0}
+[pod/orders-7d4b9c-m5tqr/orders] 2026-12-07T17:03:26.991374416Z {"time":"2026-12-07T17:03:26.991277458Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1010","query":"","ms":0}

@@ -1,0 +1,9 @@
+{"Time":"2026-12-07T17:11:58.976722Z","Action":"start","Package":"ex.com/m/p"}
+{"Time":"2026-12-07T17:11:58.978086875Z","Action":"run","Package":"ex.com/m/p","Test":"TestA"}
+{"Time":"2026-12-07T17:11:58.978127875Z","Action":"output","Package":"ex.com/m/p","Test":"TestA","Output":"=== RUN   TestA\n","OutputType":"frame"}
+{"Time":"2026-12-07T17:11:58.97814325Z","Action":"output","Package":"ex.com/m/p","Test":"TestA","Output":"    p_test.go:3: bad value\n","OutputType":"error"}
+{"Time":"2026-12-07T17:11:58.97814825Z","Action":"output","Package":"ex.com/m/p","Test":"TestA","Output":"--- FAIL: TestA (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T17:11:58.978149834Z","Action":"fail","Package":"ex.com/m/p","Test":"TestA","Elapsed":0}
+{"Time":"2026-12-07T17:11:58.978156625Z","Action":"output","Package":"ex.com/m/p","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-07T17:11:58.978337584Z","Action":"output","Package":"ex.com/m/p","Output":"FAIL\tex.com/m/p\t0.001s\n","OutputType":"frame"}
+{"Time":"2026-12-07T17:11:58.978345167Z","Action":"fail","Package":"ex.com/m/p","Elapsed":0.002}

@@ -1,0 +1,4 @@
+=== RUN   TestDiscountSmall
+--- PASS: TestDiscountSmall (0.00s)
+PASS
+ok  	example.com/orders/pricing	0.001s

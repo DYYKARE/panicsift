@@ -1,0 +1,14 @@
+{
+  "name": "panicsift-marketplace",
+  "description": "Marketplace for panicsift, which finds and groups Go panics in service and CI logs.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "panicsift",
+      "source": "./plugin",
+      "description": "Find and group Go panics, fatal errors and crash exits in service and CI logs, with the code location, pods and times for each."
+    }
+  ]
+}

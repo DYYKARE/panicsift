@@ -1,0 +1,118 @@
+waiting
+SIGQUIT: quit
+PC=0x1c920 m=0 sigcode=0
+
+goroutine 0 gp=0x18a6c0 m=0 mp=0x18aec0 [idle]:
+internal/runtime/syscall/linux.Syscall6(0x16, 0x3, 0xfffff6e812d8, 0x80, 0xea5f, 0x0, 0x0)
+	internal/runtime/syscall/linux/asm_linux_arm64.s:17 +0x20 fp=0xfffff6e81200 sp=0xfffff6e81200 pc=0x1c920
+internal/runtime/syscall/linux.EpollWait(0x0?, {0xfffff6e812d8?, 0x0?, 0x0?}, 0x0?, 0x0?)
+	internal/runtime/syscall/linux/syscall_linux.go:32 +0x50 fp=0xfffff6e81270 sp=0xfffff6e81200 pc=0x1c750
+runtime.netpoll(0xdf8473484)
+	runtime/netpoll_epoll.go:133 +0xfc fp=0xfffff6e81b00 sp=0xfffff6e81270 pc=0x4dc6c
+runtime.findRunnable()
+	runtime/proc.go:3769 +0x9c8 fp=0xfffff6e81cd0 sp=0xfffff6e81b00 pc=0x59b28
+runtime.schedule()
+	runtime/proc.go:4179 +0x90 fp=0xfffff6e81d10 sp=0xfffff6e81cd0 pc=0x5b3e0
+runtime.park_m(0x2c6cb44321e0)
+	runtime/proc.go:4319 +0x23c fp=0xfffff6e81d70 sp=0xfffff6e81d10 pc=0x5b85c
+runtime.mcall()
+	runtime/asm_arm64.s:319 +0x54 fp=0xfffff6e81d80 sp=0xfffff6e81d70 pc=0x87e04
+
+goroutine 1 gp=0x2c6cb44321e0 m=nil [sleep]:
+runtime.gopark(0x1f33ebb0adf6?, 0xa30b4?, 0x30?, 0x0?, 0x2c6cb44400b8?)
+	runtime/proc.go:474 +0xb8 fp=0x2c6cb44b2da0 sp=0x2c6cb44b2d80 pc=0x844b8
+time.Sleep(0xdf8475800)
+	runtime/time.go:368 +0x150 fp=0x2c6cb44b2e00 sp=0x2c6cb44b2da0 pc=0x86dd0
+main.main()
+	example.com/orders/cmd/crashkinds/main.go:42 +0x154 fp=0x2c6cb44b2ea0 sp=0x2c6cb44b2e00 pc=0xa30c4
+runtime.main()
+	runtime/proc.go:302 +0x380 fp=0x2c6cb44b2fd0 sp=0x2c6cb44b2ea0 pc=0x537e0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x2c6cb44b2fd0 sp=0x2c6cb44b2fd0 pc=0x89da4
+
+goroutine 2 gp=0x2c6cb4432780 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xb8 fp=0x2c6cb448cf90 sp=0x2c6cb448cf70 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.forcegchelper()
+	runtime/proc.go:387 +0xb4 fp=0x2c6cb448cfd0 sp=0x2c6cb448cf90 pc=0x53ac4
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x2c6cb448cfd0 sp=0x2c6cb448cfd0 pc=0x89da4
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:375 +0x24
+
+goroutine 3 gp=0x2c6cb4432d20 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xb8 fp=0x2c6cb448d770 sp=0x2c6cb448d750 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.bgsweep(0x2c6cb44ac000)
+	runtime/mgcsweep.go:279 +0x9c fp=0x2c6cb448d7b0 sp=0x2c6cb448d770 pc=0x4006c
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:214 +0x20 fp=0x2c6cb448d7d0 sp=0x2c6cb448d7b0 pc=0x7d530
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x2c6cb448d7d0 sp=0x2c6cb448d7d0 pc=0x89da4
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:214 +0x6c
+
+goroutine 4 gp=0x2c6cb4432f00 m=nil [GC scavenge wait]:
+runtime.gopark(0x2c6cb44ac000?, 0xb9590?, 0x1?, 0x0?, 0x2c6cb4432f00?)
+	runtime/proc.go:474 +0xb8 fp=0x2c6cb448df60 sp=0x2c6cb448df40 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.(*scavengerState).park(0x18a3c0)
+	runtime/mgcscavenge.go:425 +0x5c fp=0x2c6cb448df90 sp=0x2c6cb448df60 pc=0x3dcec
+runtime.bgscavenge(0x2c6cb44ac000)
+	runtime/mgcscavenge.go:653 +0x44 fp=0x2c6cb448dfb0 sp=0x2c6cb448df90 pc=0x3e1f4
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:215 +0x20 fp=0x2c6cb448dfd0 sp=0x2c6cb448dfb0 pc=0x7d4f0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x2c6cb448dfd0 sp=0x2c6cb448dfd0 pc=0x89da4
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:215 +0xac
+
+goroutine 5 gp=0x2c6cb44334a0 m=nil [finalizer wait]:
+runtime.gopark(0x15?, 0xffffba461138?, 0xf8?, 0xc5?, 0x18aec0?)
+	runtime/proc.go:474 +0xb8 fp=0x2c6cb448c580 sp=0x2c6cb448c560 pc=0x844b8
+runtime.runFinalizers()
+	runtime/mfinal.go:210 +0x100 fp=0x2c6cb448c7d0 sp=0x2c6cb448c580 pc=0x315a0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x2c6cb448c7d0 sp=0x2c6cb448c7d0 pc=0x89da4
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:172 +0x78
+
+r0      0xfffffffffffffffc
+r1      0xfffff6e812d8
+r2      0x80
+r3      0xea5f
+r4      0x0
+r5      0x0
+r6      0x0
+r7      0x0
+r8      0x16
+r9      0x33206a3e5029c0
+r10     0xffffffffffffff
+r11     0xbfb60918f6
+r12     0x180bc0
+r13     0x52
+r14     0x2c6cb444a078
+r15     0x13
+r16     0xfffff6e72160
+r17     0xfffff6e812f0
+r18     0x0
+r19     0x58e0
+r20     0xfffff6e81270
+r21     0x18aec0
+r22     0x2c6cb4434000
+r23     0x0
+r24     0x0
+r25     0x0
+r26     0x1730b8
+r27     0x180000
+r28     0x18a6c0
+r29     0xfffff6e811f8
+lr      0x1c750
+sp      0xfffff6e81200
+pc      0x1c920
+fault   0x0

@@ -1,0 +1,20 @@
+--- FAIL: TestDiscountLarge (0.00s)
+panic: runtime error: index out of range [4] with length 3 [recovered, repanicked]
+
+goroutine 18 [running]:
+testing.tRunner.func1.2({0x2b2738, 0x34c7057ee000})
+	testing/testing.go:2125 +0x1a0
+testing.tRunner.func1()
+	testing/testing.go:2128 +0x2c8
+panic({0x2b2738?, 0x34c7057ee000?})
+	runtime/panic.go:859 +0x120
+example.com/orders/pricing.Discount(...)
+	example.com/orders/pricing/pricing.go:7
+example.com/orders/pricing.TestDiscountLarge(0x34c7057e8248?)
+	example.com/orders/pricing/crash_test.go:9 +0x20
+testing.tRunner(0x34c7057e8248, 0x2bdde8)
+	testing/testing.go:2195 +0xc4
+created by testing.(*T).Run in goroutine 1
+	testing/testing.go:2260 +0x3b8
+FAIL	example.com/orders/pricing	0.005s
+FAIL

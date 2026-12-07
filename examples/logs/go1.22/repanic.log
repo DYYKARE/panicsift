@@ -1,0 +1,10 @@
+panic: first failure [recovered]
+	panic: cleanup failed after: first failure
+
+goroutine 1 [running]:
+main.main.func1()
+	example.com/orders/cmd/crashkinds/main.go:27 +0x70
+panic({0xa7280?, 0xdbb78?})
+	runtime/panic.go:770 +0x124
+main.main()
+	example.com/orders/cmd/crashkinds/main.go:29 +0x2b4

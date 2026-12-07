@@ -1,0 +1,2 @@
+# ex.com/m/b [ex.com/m/b.test]
+b/b_test.go:3:39: cannot use "s" (untyped string constant) as int value in variable declaration

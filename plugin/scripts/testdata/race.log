@@ -1,0 +1,30 @@
+==================
+WARNING: DATA RACE
+Read at 0x00c000014108 by goroutine 7:
+  main.main.func1()
+      /tmp/r/main.go:3 +0x2c
+
+Previous write at 0x00c000014108 by main goroutine:
+  main.main()
+      /tmp/r/main.go:3 +0xb0
+
+Goroutine 7 (running) created at:
+  main.main()
+      /tmp/r/main.go:3 +0x98
+==================
+==================
+WARNING: DATA RACE
+Read at 0x00c000014108 by main goroutine:
+  main.main()
+      /tmp/r/main.go:3 +0xfc
+
+Previous write at 0x00c000014108 by goroutine 7:
+  main.main.func1()
+      /tmp/r/main.go:3 +0x3c
+
+Goroutine 7 (finished) created at:
+  main.main()
+      /tmp/r/main.go:3 +0x98
+==================
+2024-01-01T00:00:00Z level=info msg=done 2
+Found 2 data race(s)

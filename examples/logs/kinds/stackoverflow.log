@@ -1,0 +1,266 @@
+runtime: goroutine stack exceeds 65536-byte limit
+runtime: sp=0x31bf9efca3a0 stack=[0x31bf9efca000, 0x31bf9efda000]
+fatal error: stack overflow
+
+runtime stack:
+runtime.throw({0xb1834?, 0x200000008?})
+	runtime/panic.go:1245 +0x38 fp=0xffffd7299800 sp=0xffffd72997d0 pc=0x843a8
+runtime.newstack()
+	runtime/stack.go:1207 +0x480 fp=0xffffd7299930 sp=0xffffd7299800 pc=0x6aad0
+runtime.morestack()
+	runtime/asm_arm64.s:487 +0x70 fp=0xffffd7299930 sp=0xffffd7299930 pc=0x87fa0
+
+goroutine 1 gp=0x31bf9ef241e0 m=0 mp=0x18aec0 [running]:
+main.main.func2(0x7d3?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x48 fp=0x31bf9efca3a0 sp=0x31bf9efca3a0 pc=0xa3268
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca3c0 sp=0x31bf9efca3a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca3e0 sp=0x31bf9efca3c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca400 sp=0x31bf9efca3e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca420 sp=0x31bf9efca400 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca440 sp=0x31bf9efca420 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca460 sp=0x31bf9efca440 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca480 sp=0x31bf9efca460 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca4a0 sp=0x31bf9efca480 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca4c0 sp=0x31bf9efca4a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca4e0 sp=0x31bf9efca4c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca500 sp=0x31bf9efca4e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca520 sp=0x31bf9efca500 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca540 sp=0x31bf9efca520 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca560 sp=0x31bf9efca540 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca580 sp=0x31bf9efca560 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca5a0 sp=0x31bf9efca580 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca5c0 sp=0x31bf9efca5a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca5e0 sp=0x31bf9efca5c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca600 sp=0x31bf9efca5e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca620 sp=0x31bf9efca600 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca640 sp=0x31bf9efca620 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca660 sp=0x31bf9efca640 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca680 sp=0x31bf9efca660 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca6a0 sp=0x31bf9efca680 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca6c0 sp=0x31bf9efca6a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca6e0 sp=0x31bf9efca6c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca700 sp=0x31bf9efca6e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca720 sp=0x31bf9efca700 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca740 sp=0x31bf9efca720 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca760 sp=0x31bf9efca740 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca780 sp=0x31bf9efca760 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca7a0 sp=0x31bf9efca780 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca7c0 sp=0x31bf9efca7a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca7e0 sp=0x31bf9efca7c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca800 sp=0x31bf9efca7e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca820 sp=0x31bf9efca800 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca840 sp=0x31bf9efca820 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca860 sp=0x31bf9efca840 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca880 sp=0x31bf9efca860 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca8a0 sp=0x31bf9efca880 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca8c0 sp=0x31bf9efca8a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca8e0 sp=0x31bf9efca8c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca900 sp=0x31bf9efca8e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca920 sp=0x31bf9efca900 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca940 sp=0x31bf9efca920 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca960 sp=0x31bf9efca940 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca980 sp=0x31bf9efca960 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca9a0 sp=0x31bf9efca980 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efca9c0 sp=0x31bf9efca9a0 pc=0xa324c
+...1907 frames elided...
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9840 sp=0x31bf9efd9820 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9860 sp=0x31bf9efd9840 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9880 sp=0x31bf9efd9860 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd98a0 sp=0x31bf9efd9880 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd98c0 sp=0x31bf9efd98a0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd98e0 sp=0x31bf9efd98c0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9900 sp=0x31bf9efd98e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9920 sp=0x31bf9efd9900 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9940 sp=0x31bf9efd9920 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9960 sp=0x31bf9efd9940 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9980 sp=0x31bf9efd9960 pc=0xa324c
+main.main.func2(0x31bf9efa49b8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd99a0 sp=0x31bf9efd9980 pc=0xa324c
+main.main.func2(0x31bf9efa49e8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd99c0 sp=0x31bf9efd99a0 pc=0xa324c
+main.main.func2(0x31bf9efa4a08?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd99e0 sp=0x31bf9efd99c0 pc=0xa324c
+main.main.func2(0x31bf9efa4a38?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9a00 sp=0x31bf9efd99e0 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9a20 sp=0x31bf9efd9a00 pc=0xa324c
+main.main.func2(0x1a9888?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9a40 sp=0x31bf9efd9a20 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9a60 sp=0x31bf9efd9a40 pc=0xa324c
+main.main.func2(0xffffbde55c20?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9a80 sp=0x31bf9efd9a60 pc=0xa324c
+main.main.func2(0x0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9aa0 sp=0x31bf9efd9a80 pc=0xa324c
+main.main.func2(0x31bf9efa4b18?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9ac0 sp=0x31bf9efd9aa0 pc=0xa324c
+main.main.func2(0x31bf9efa4b08?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9ae0 sp=0x31bf9efd9ac0 pc=0xa324c
+main.main.func2(0x31bf9efa4b48?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9b00 sp=0x31bf9efd9ae0 pc=0xa324c
+main.main.func2(0xffffbde55c20?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9b20 sp=0x31bf9efd9b00 pc=0xa324c
+main.main.func2(0x31bf9efa4b68?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9b40 sp=0x31bf9efd9b20 pc=0xa324c
+main.main.func2(0x31bf9efa4bc8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9b60 sp=0x31bf9efd9b40 pc=0xa324c
+main.main.func2(0x31bf9efa4bc8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9b80 sp=0x31bf9efd9b60 pc=0xa324c
+main.main.func2(0xffffbde4a108?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9ba0 sp=0x31bf9efd9b80 pc=0xa324c
+main.main.func2(0x31bf9efa4bf8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9bc0 sp=0x31bf9efd9ba0 pc=0xa324c
+main.main.func2(0x31bf9efa4c48?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9be0 sp=0x31bf9efd9bc0 pc=0xa324c
+main.main.func2(0xc8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9c00 sp=0x31bf9efd9be0 pc=0xa324c
+main.main.func2(0x31bf9efa4c48?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9c20 sp=0x31bf9efd9c00 pc=0xa324c
+main.main.func2(0x808080808080596d?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9c40 sp=0x31bf9efd9c20 pc=0xa324c
+main.main.func2(0x31bf9efa4d38?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9c60 sp=0x31bf9efd9c40 pc=0xa324c
+main.main.func2(0x31bf9efa4cb8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9c80 sp=0x31bf9efd9c60 pc=0xa324c
+main.main.func2(0x31bf9efa4cd8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9ca0 sp=0x31bf9efd9c80 pc=0xa324c
+main.main.func2(0x31bf9efa4cf8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9cc0 sp=0x31bf9efd9ca0 pc=0xa324c
+main.main.func2(0xcbd61e9dd313b3e9?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9ce0 sp=0x31bf9efd9cc0 pc=0xa324c
+main.main.func2(0x31bf9efa4d38?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9d00 sp=0x31bf9efd9ce0 pc=0xa324c
+main.main.func2(0x1b0740?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9d20 sp=0x31bf9efd9d00 pc=0xa324c
+main.main.func2(0x15e0a8?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9d40 sp=0x31bf9efd9d20 pc=0xa324c
+main.main.func2(0x31bf9efa4d78?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9d60 sp=0x31bf9efd9d40 pc=0xa324c
+main.main.func2(0x15?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9d80 sp=0x31bf9efd9d60 pc=0xa324c
+main.main.func2(0x31bf9ef241e0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9da0 sp=0x31bf9efd9d80 pc=0xa324c
+main.main.func2(0x31bf9efa4e38?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9dc0 sp=0x31bf9efd9da0 pc=0xa324c
+main.main.func2(0x18aec0?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9de0 sp=0x31bf9efd9dc0 pc=0xa324c
+main.main.func2(0xffffbde4a108?)
+	example.com/orders/cmd/crashkinds/main.go:37 +0x2c fp=0x31bf9efd9e00 sp=0x31bf9efd9de0 pc=0xa324c
+main.main()
+	example.com/orders/cmd/crashkinds/main.go:38 +0x258 fp=0x31bf9efd9ea0 sp=0x31bf9efd9e00 pc=0xa31c8
+runtime.main()
+	runtime/proc.go:302 +0x380 fp=0x31bf9efd9fd0 sp=0x31bf9efd9ea0 pc=0x537e0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x31bf9efd9fd0 sp=0x31bf9efd9fd0 pc=0x89da4
+
+goroutine 2 gp=0x31bf9ef24780 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xb8 fp=0x31bf9ef84f90 sp=0x31bf9ef84f70 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.forcegchelper()
+	runtime/proc.go:387 +0xb4 fp=0x31bf9ef84fd0 sp=0x31bf9ef84f90 pc=0x53ac4
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x31bf9ef84fd0 sp=0x31bf9ef84fd0 pc=0x89da4
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:375 +0x24
+
+goroutine 3 gp=0x31bf9ef24d20 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xb8 fp=0x31bf9ef85770 sp=0x31bf9ef85750 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.bgsweep(0x31bf9ef7e000)
+	runtime/mgcsweep.go:279 +0x9c fp=0x31bf9ef857b0 sp=0x31bf9ef85770 pc=0x4006c
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:214 +0x20 fp=0x31bf9ef857d0 sp=0x31bf9ef857b0 pc=0x7d530
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x31bf9ef857d0 sp=0x31bf9ef857d0 pc=0x89da4
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:214 +0x6c
+
+goroutine 4 gp=0x31bf9ef24f00 m=nil [GC scavenge wait]:
+runtime.gopark(0x31bf9ef7e000?, 0xb9590?, 0x1?, 0x0?, 0x31bf9ef24f00?)
+	runtime/proc.go:474 +0xb8 fp=0x31bf9ef85f60 sp=0x31bf9ef85f40 pc=0x844b8
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.(*scavengerState).park(0x18a3c0)
+	runtime/mgcscavenge.go:425 +0x5c fp=0x31bf9ef85f90 sp=0x31bf9ef85f60 pc=0x3dcec
+runtime.bgscavenge(0x31bf9ef7e000)
+	runtime/mgcscavenge.go:653 +0x44 fp=0x31bf9ef85fb0 sp=0x31bf9ef85f90 pc=0x3e1f4
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:215 +0x20 fp=0x31bf9ef85fd0 sp=0x31bf9ef85fb0 pc=0x7d4f0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x31bf9ef85fd0 sp=0x31bf9ef85fd0 pc=0x89da4
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:215 +0xac
+
+goroutine 5 gp=0x31bf9ef254a0 m=nil [finalizer wait]:
+runtime.gopark(0x15?, 0xffffbde4a138?, 0xf8?, 0x45?, 0x18aec0?)
+	runtime/proc.go:474 +0xb8 fp=0x31bf9ef84580 sp=0x31bf9ef84560 pc=0x844b8
+runtime.runFinalizers()
+	runtime/mfinal.go:210 +0x100 fp=0x31bf9ef847d0 sp=0x31bf9ef84580 pc=0x315a0
+runtime.goexit({})
+	runtime/asm_arm64.s:1039 +0x4 fp=0x31bf9ef847d0 sp=0x31bf9ef847d0 pc=0x89da4
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:172 +0x78

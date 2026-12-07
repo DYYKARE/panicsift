@@ -1,0 +1,12 @@
+2024-01-01T00:00:01Z level=info msg=tick
+2024-01-01T00:00:02Z level=info msg=tick
+2024-01-01T00:00:03Z level=info msg=tick
+2024-01-01T00:00:04Z level=info msg=tick
+2024-01-01T00:00:05Z level=info msg=tick
+2024-01-01T00:00:06Z level=info msg=tick
+[31mpanic: runtime error: invalid memory address or nil pointer dereference[0m
+[31m[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0xa302c][0m
+[31m[0m
+[31mgoroutine 1 [running]:[0m
+[31mmain.main()[0m
+[31m	example.com/orders/cmd/crashkinds/main.go:23 +0xbc[0m

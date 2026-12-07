@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["triaging-go-panics-in-logs"],
+    "query": "Our Go API pods keep restarting and the ALB shows 502s. Here's kubectl logs output from all pods. What's crashing?",
+    "expected_behavior": [
+      "Saves the log and runs run.sh on it",
+      "Lists the crash groups that end the process first, with message, file:line and pods",
+      "Reads the code at the top locations and explains each cause without editing code"
+    ]
+  },
+  {
+    "skills": ["triaging-go-panics-in-logs"],
+    "query": "Did yesterday's deploy add any new panics? I have logs from before and after.",
+    "expected_behavior": [
+      "Runs run.sh with -base set to the before log",
+      "Separates new crashes from ones still there",
+      "Says crashes not seen after the deploy aren't proven fixed"
+    ]
+  },
+  {
+    "skills": ["triaging-go-panics-in-logs"],
+    "query": "panicsift found nothing in these logs, so the service is fine, right?",
+    "expected_behavior": [
+      "Checks the exit code and any input problems first",
+      "Explains that OOM kills, failed probes and rotated logs leave no panic",
+      "Suggests checking the pod's lastState for restarts"
+    ]
+  }
+]

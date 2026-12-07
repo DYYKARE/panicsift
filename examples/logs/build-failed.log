@@ -1,0 +1,2 @@
+# example.com/orders/broken
+broken/broken.go:7:9: invalid operation: qty * price (mismatched types int and float64)

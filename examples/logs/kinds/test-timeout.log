@@ -1,0 +1,35 @@
+panic: test timed out after 1s
+	running tests:
+		TestSlowSync (1s)
+
+goroutine 17 [running]:
+testing.(*M).startAlarm.func1()
+	testing/testing.go:2961 +0x2c4
+created by time.goFunc
+	time/sleep.go:182 +0x38
+
+goroutine 1 [chan receive]:
+testing.(*T).Run(0x634fb4c2a008, {0x151e0d?, 0x634fb4b62a88?}, 0x2bda08)
+	testing/testing.go:2268 +0x3cc
+testing.runTests.func1(0x634fb4c2a008)
+	testing/testing.go:2744 +0x38
+testing.tRunner(0x634fb4c2a008, 0x634fb4b62bb8)
+	testing/testing.go:2195 +0xc4
+testing.runTests({0x153b65, 0x12}, {0x1565b7, 0x1b}, 0x634fb4aee300, {0x2d9978, 0x1, 0x1}, {0x634fb4b62c58?, 0x634fb4b5c180?, ...})
+	testing/testing.go:2742 +0x400
+testing.(*M).Run(0x634fb4b746e0)
+	testing/testing.go:2602 +0x578
+main.main()
+	_testmain.go:46 +0x80
+
+goroutine 6 [sleep]:
+time.Sleep(0x12a05f200)
+	runtime/time.go:368 +0x150
+example.com/orders/slowtest.TestSlowSync(0x634fb4c2a248?)
+	example.com/orders/slowtest/slow_test.go:12 +0x28
+testing.tRunner(0x634fb4c2a248, 0x2bda08)
+	testing/testing.go:2195 +0xc4
+created by testing.(*T).Run in goroutine 1
+	testing/testing.go:2260 +0x3b8
+FAIL	example.com/orders/slowtest	1.015s
+FAIL

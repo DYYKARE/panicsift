@@ -1,0 +1,2 @@
+q/main.go:2:8: no required module provides package github.com/nope/nope; to add it:
+	go get github.com/nope/nope

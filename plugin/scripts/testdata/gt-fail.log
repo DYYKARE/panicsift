@@ -1,0 +1,5 @@
+--- FAIL: TestA (0.00s)
+    p_test.go:3: bad value
+FAIL
+FAIL	ex.com/m/p	0.001s
+FAIL

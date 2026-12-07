@@ -1,0 +1,9 @@
+fatal error: all goroutines are asleep - deadlock!
+
+goroutine 1 [semacquire]:
+sync.runtime_Semacquire(0x400009ce01?)
+	runtime/sema.go:62 +0x2c
+sync.(*WaitGroup).Wait(0x40000a2010)
+	sync/waitgroup.go:116 +0x74
+main.main()
+	example.com/orders/cmd/crashkinds/main.go:33 +0x1f8

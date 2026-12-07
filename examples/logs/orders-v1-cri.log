@@ -1,0 +1,391 @@
+2026-12-07T17:03:25.688346013Z stdout F {"time":"2026-12-07T17:03:25.688119347Z","level":"INFO","msg":"listening","addr":"127.0.0.1:18101","version":"v1"}
+2026-12-07T17:03:25.706665138Z stdout F {"time":"2026-12-07T17:03:25.70663193Z","level":"INFO","msg":"request","method":"GET","path":"/healthz","query":"","ms":0}
+2026-12-07T17:03:25.756342555Z stdout F {"time":"2026-12-07T17:03:25.756180597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+2026-12-07T17:03:25.774297513Z stdout F {"time":"2026-12-07T17:03:25.774193805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:25.793343055Z stdout F {"time":"2026-12-07T17:03:25.793269722Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+2026-12-07T17:03:25.811139347Z stdout F {"time":"2026-12-07T17:03:25.811032888Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+2026-12-07T17:03:25.828088638Z stdout F {"time":"2026-12-07T17:03:25.828029055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+2026-12-07T17:03:25.84436293Z stderr F 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47376: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:25.84436343Z stderr F goroutine 18 [running]:
+2026-12-07T17:03:25.844363597Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:25.844363722Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:25.844363847Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:25.844363972Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:25.844366763Z stderr F main.(*server).total(...)
+2026-12-07T17:03:25.844366972Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:25.844367263Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+2026-12-07T17:03:25.844367388Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:25.844367555Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806262d0?}, 0x32507e77?)
+2026-12-07T17:03:25.84436768Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.844367847Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98064da18?, {0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+2026-12-07T17:03:25.844367972Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:25.844368388Z stderr F main.accessLog.func1({0x5ac998, 0x13f9806262d0}, 0x13f980620640)
+2026-12-07T17:03:25.844368555Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:25.84436868Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806262d0?}, 0x13f98064dae0?)
+2026-12-07T17:03:25.844368805Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.844368972Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616000?}, {0x5ac998?, 0x13f9806262d0?}, 0x1?)
+2026-12-07T17:03:25.844369097Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:25.84436943Z stderr F net/http.(*conn).serve(0x13f98060a000, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:25.844369555Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:25.844369763Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:25.844369888Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:25.84476068Z stderr F 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47388: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:25.844761472Z stderr F goroutine 23 [running]:
+2026-12-07T17:03:25.844761972Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:25.844762388Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:25.844762513Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:25.844762638Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:25.844762763Z stderr F main.(*server).total(...)
+2026-12-07T17:03:25.844763305Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:25.844763888Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+2026-12-07T17:03:25.844764263Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:25.844764472Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806263c0?}, 0x32588a09?)
+2026-12-07T17:03:25.84476893Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.844769097Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ca18?, {0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+2026-12-07T17:03:25.844769222Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:25.844769722Z stderr F main.accessLog.func1({0x5ac998, 0x13f9806263c0}, 0x13f980620780)
+2026-12-07T17:03:25.844769888Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:25.844770055Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806263c0?}, 0x13f98053cae0?)
+2026-12-07T17:03:25.84477018Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.844770347Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616300?}, {0x5ac998?, 0x13f9806263c0?}, 0x1?)
+2026-12-07T17:03:25.844770472Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:25.844771013Z stderr F net/http.(*conn).serve(0x13f98060a510, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:25.844771138Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:25.844771263Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:25.84477143Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:25.862623305Z stdout F {"time":"2026-12-07T17:03:25.862506805Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:25.878976555Z stdout F {"time":"2026-12-07T17:03:25.878885097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+2026-12-07T17:03:25.896361805Z stdout F {"time":"2026-12-07T17:03:25.896218055Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1006","query":"","ms":0}
+2026-12-07T17:03:25.916784513Z stdout F {"time":"2026-12-07T17:03:25.91615618Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:25.933802472Z stdout F {"time":"2026-12-07T17:03:25.933344347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1007","query":"","ms":0}
+2026-12-07T17:03:25.952797597Z stdout F {"time":"2026-12-07T17:03:25.95257593Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1008","query":"","ms":0}
+2026-12-07T17:03:25.970967597Z stderr F 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47390: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:25.970968597Z stderr F goroutine 11 [running]:
+2026-12-07T17:03:25.970969222Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:25.97096968Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:25.970969805Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:25.97096993Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:25.970970055Z stderr F main.(*server).total(...)
+2026-12-07T17:03:25.970974097Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:25.970982305Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+2026-12-07T17:03:25.97098243Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:25.970982847Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9807121e0?}, 0x39ccfe00?)
+2026-12-07T17:03:25.970982972Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.970983472Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+2026-12-07T17:03:25.970983555Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:25.97098518Z stderr F main.accessLog.func1({0x5ac998, 0x13f9807121e0}, 0x13f9807023c0)
+2026-12-07T17:03:25.970986055Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:25.97098618Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9807121e0?}, 0x13f9805b9ae0?)
+2026-12-07T17:03:25.970986263Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.970986722Z stderr F net/http.serverHandler.ServeHTTP({0x13f980556480?}, {0x5ac998?, 0x13f9807121e0?}, 0x1?)
+2026-12-07T17:03:25.970986847Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:25.970988347Z stderr F net/http.(*conn).serve(0x13f98059c480, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:25.970988472Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:25.970988638Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:25.970988763Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:25.97305493Z stderr F 2026/12/07 17:03:25 http: panic serving 127.0.0.1:47402: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:25.973055263Z stderr F goroutine 28 [running]:
+2026-12-07T17:03:25.973055513Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:25.973055638Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:25.973055888Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:25.973055972Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:25.973056097Z stderr F main.(*server).total(...)
+2026-12-07T17:03:25.973056347Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:25.973056638Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+2026-12-07T17:03:25.973056722Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:25.973056847Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9807122d0?}, 0x39f84691?)
+2026-12-07T17:03:25.973056972Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.973057097Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+2026-12-07T17:03:25.973057222Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:25.973057638Z stderr F main.accessLog.func1({0x5ac998, 0x13f9807122d0}, 0x13f980620b40)
+2026-12-07T17:03:25.973057763Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:25.973057888Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9807122d0?}, 0x13f98053bae0?)
+2026-12-07T17:03:25.973057972Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:25.973058097Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616480?}, {0x5ac998?, 0x13f9807122d0?}, 0x1?)
+2026-12-07T17:03:25.97305818Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:25.973058555Z stderr F net/http.(*conn).serve(0x13f98060a7e0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:25.97305868Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:25.973059097Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:25.973059222Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:25.990295013Z stdout F {"time":"2026-12-07T17:03:25.99011493Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.009340305Z stdout F {"time":"2026-12-07T17:03:26.009117638Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1009","query":"","ms":0}
+2026-12-07T17:03:26.031214472Z stdout F {"time":"2026-12-07T17:03:26.03062743Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1010","query":"","ms":0}
+2026-12-07T17:03:26.049919722Z stdout F {"time":"2026-12-07T17:03:26.049510805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1011","query":"","ms":0}
+2026-12-07T17:03:26.06872293Z stdout F {"time":"2026-12-07T17:03:26.06847968Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:26.084954055Z stdout F {"time":"2026-12-07T17:03:26.084852222Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1012","query":"","ms":0}
+2026-12-07T17:03:26.104948722Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47418: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.10495043Z stderr F goroutine 29 [running]:
+2026-12-07T17:03:26.104951263Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.104951388Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.104952055Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.10495218Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.104952597Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.104952847Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.104954597Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626a50}, 0x13f980621040)
+2026-12-07T17:03:26.104954722Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.104955263Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626a50?}, 0x62ca442?)
+2026-12-07T17:03:26.104955388Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.104955513Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b5a18?, {0x5ac998, 0x13f980626a50}, 0x13f980621040)
+2026-12-07T17:03:26.10495593Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.104957388Z stderr F main.accessLog.func1({0x5ac998, 0x13f980626a50}, 0x13f980621040)
+2026-12-07T17:03:26.104957763Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.104958222Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626a50?}, 0x13f9805b5ae0?)
+2026-12-07T17:03:26.104958305Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.104958722Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616500?}, {0x5ac998?, 0x13f980626a50?}, 0x1?)
+2026-12-07T17:03:26.104958847Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.104959763Z stderr F net/http.(*conn).serve(0x13f98060a870, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.104959888Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.104960013Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.104960472Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.107205638Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47426: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.107210513Z stderr F goroutine 41 [running]:
+2026-12-07T17:03:26.107211597Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.107211805Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.107212222Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.107212305Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.10721243Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.10721368Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.107215513Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+2026-12-07T17:03:26.107215638Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.107215805Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626b40?}, 0x661d284?)
+2026-12-07T17:03:26.107222388Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.107222513Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+2026-12-07T17:03:26.107222638Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.107223472Z stderr F main.accessLog.func1({0x5ac998, 0x13f980626b40}, 0x13f9807028c0)
+2026-12-07T17:03:26.107223597Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.107223722Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626b40?}, 0x13f98053bae0?)
+2026-12-07T17:03:26.107223972Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.107224097Z stderr F net/http.serverHandler.ServeHTTP({0x13f9807160c0?}, {0x5ac998?, 0x13f980626b40?}, 0x1?)
+2026-12-07T17:03:26.107224222Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.107226055Z stderr F net/http.(*conn).serve(0x13f9807063f0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.10722618Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.107226555Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.10722668Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.12362593Z stdout F {"time":"2026-12-07T17:03:26.123587347Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.139970722Z stdout F {"time":"2026-12-07T17:03:26.13974193Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1013","query":"","ms":0}
+2026-12-07T17:03:26.159284138Z stdout F {"time":"2026-12-07T17:03:26.158944472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1014","query":"","ms":0}
+2026-12-07T17:03:26.178173847Z stdout F {"time":"2026-12-07T17:03:26.177960097Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1015","query":"","ms":0}
+2026-12-07T17:03:26.199204555Z stdout F {"time":"2026-12-07T17:03:26.198820139Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1016","query":"","ms":0}
+2026-12-07T17:03:26.222102847Z stdout F {"time":"2026-12-07T17:03:26.220591097Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:26.240825222Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47438: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.240827014Z stderr F goroutine 51 [running]:
+2026-12-07T17:03:26.240827972Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.240828097Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.240828514Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.240829097Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.240829805Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.240830597Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.240831597Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+2026-12-07T17:03:26.240832055Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.240832472Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805ae960?}, 0xe4ca467?)
+2026-12-07T17:03:26.240832639Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.240833055Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+2026-12-07T17:03:26.24083318Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.240834805Z stderr F main.accessLog.func1({0x5ac998, 0x13f9805ae960}, 0x13f9804cca00)
+2026-12-07T17:03:26.24083493Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.240835347Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805ae960?}, 0x13f9805b9ae0?)
+2026-12-07T17:03:26.240835472Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.240835597Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616640?}, {0x5ac998?, 0x13f9805ae960?}, 0x1?)
+2026-12-07T17:03:26.240836055Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.240837305Z stderr F net/http.(*conn).serve(0x13f98060abd0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.24083743Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.24083768Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.240837805Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.24251093Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47444: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.242512555Z stderr F goroutine 45 [running]:
+2026-12-07T17:03:26.24251343Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.242513847Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.242513972Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.242514055Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.242514764Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.242515597Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.242516347Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+2026-12-07T17:03:26.242516472Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.24251693Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805aea50?}, 0xe72ab44?)
+2026-12-07T17:03:26.242517389Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.242517847Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+2026-12-07T17:03:26.24251793Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.242518764Z stderr F main.accessLog.func1({0x5ac998, 0x13f9805aea50}, 0x13f980702c80)
+2026-12-07T17:03:26.242519222Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.242519347Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805aea50?}, 0x13f98053bae0?)
+2026-12-07T17:03:26.242519472Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.242520472Z stderr F net/http.serverHandler.ServeHTTP({0x13f9807161c0?}, {0x5ac998?, 0x13f9805aea50?}, 0x1?)
+2026-12-07T17:03:26.242520555Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.242521472Z stderr F net/http.(*conn).serve(0x13f980706630, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.242521889Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.242522014Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.242522139Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.26068193Z stdout F {"time":"2026-12-07T17:03:26.260456264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.27847843Z stdout F {"time":"2026-12-07T17:03:26.278310639Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1017","query":"","ms":0}
+2026-12-07T17:03:26.298418597Z stdout F {"time":"2026-12-07T17:03:26.297978597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1018","query":"","ms":0}
+2026-12-07T17:03:26.320412597Z stdout F {"time":"2026-12-07T17:03:26.319860805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1019","query":"","ms":0}
+2026-12-07T17:03:26.34301268Z stdout F {"time":"2026-12-07T17:03:26.34293243Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1020","query":"","ms":0}
+2026-12-07T17:03:26.365734472Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47460: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.365734972Z stderr F goroutine 46 [running]:
+2026-12-07T17:03:26.365735139Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.365735347Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.365735514Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.365735722Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.365735889Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.365736389Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.365736639Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+2026-12-07T17:03:26.365736847Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.365737055Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980626ff0?}, 0x15bd7bba?)
+2026-12-07T17:03:26.365737222Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.36573743Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+2026-12-07T17:03:26.365737597Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.365737847Z stderr F main.accessLog.func1({0x5ac998, 0x13f980626ff0}, 0x13f9806217c0)
+2026-12-07T17:03:26.365738014Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.365738222Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980626ff0?}, 0x13f9805b9ae0?)
+2026-12-07T17:03:26.36573843Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.365738639Z stderr F net/http.serverHandler.ServeHTTP({0x13f980556580?}, {0x5ac998?, 0x13f980626ff0?}, 0x1?)
+2026-12-07T17:03:26.365738805Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.365739305Z stderr F net/http.(*conn).serve(0x13f9807066c0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.36573968Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.365739889Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.365740097Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.366506597Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47464: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.366508139Z stderr F goroutine 68 [running]:
+2026-12-07T17:03:26.366508764Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.366508972Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.366509805Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.366510014Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.366510305Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.366510805Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.36651143Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+2026-12-07T17:03:26.36651193Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.366512472Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805aee10?}, 0x15d6ee89?)
+2026-12-07T17:03:26.366512889Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.366513389Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+2026-12-07T17:03:26.366513889Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.366514555Z stderr F main.accessLog.func1({0x5ac998, 0x13f9805aee10}, 0x13f9804ccf00)
+2026-12-07T17:03:26.366514764Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.366515264Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805aee10?}, 0x13f98053bae0?)
+2026-12-07T17:03:26.36651543Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.366515639Z stderr F net/http.serverHandler.ServeHTTP({0x13f980556680?}, {0x5ac998?, 0x13f9805aee10?}, 0x1?)
+2026-12-07T17:03:26.366515847Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.366516722Z stderr F net/http.(*conn).serve(0x13f98059c900, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.36651693Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.36651743Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.366517639Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.385052597Z stdout F {"time":"2026-12-07T17:03:26.385014014Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.402329639Z stdout F {"time":"2026-12-07T17:03:26.402133347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1021","query":"","ms":0}
+2026-12-07T17:03:26.422316347Z stdout F {"time":"2026-12-07T17:03:26.422058972Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:26.439340264Z stdout F {"time":"2026-12-07T17:03:26.438838597Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1022","query":"","ms":0}
+2026-12-07T17:03:26.458517889Z stdout F {"time":"2026-12-07T17:03:26.458195514Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1023","query":"","ms":0}
+2026-12-07T17:03:26.476913597Z stdout F {"time":"2026-12-07T17:03:26.476750347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1024","query":"","ms":0}
+2026-12-07T17:03:26.498663014Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47474: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.498663139Z stderr F goroutine 57 [running]:
+2026-12-07T17:03:26.498663305Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.49866343Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.498663597Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.498663722Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.498663847Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.498664014Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.49866418Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+2026-12-07T17:03:26.498664305Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.498664472Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9806273b0?}, 0x1db3fb5b?)
+2026-12-07T17:03:26.498664597Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.498664722Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+2026-12-07T17:03:26.498664847Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.498664972Z stderr F main.accessLog.func1({0x5ac998, 0x13f9806273b0}, 0x13f980621cc0)
+2026-12-07T17:03:26.498665139Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.498665264Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9806273b0?}, 0x13f9805b9ae0?)
+2026-12-07T17:03:26.498665389Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.498665514Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616700?}, {0x5ac998?, 0x13f9806273b0?}, 0x1?)
+2026-12-07T17:03:26.498665639Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.498665805Z stderr F net/http.(*conn).serve(0x13f98060af30, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.49866593Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.498666055Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.49866618Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.499342639Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47476: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.499343389Z stderr F goroutine 73 [running]:
+2026-12-07T17:03:26.499343639Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.499343805Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.499343972Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.499344222Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.499344347Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.499344639Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.49934493Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+2026-12-07T17:03:26.499345139Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.499345264Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805af1d0?}, 0x1dc08910?)
+2026-12-07T17:03:26.499345389Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.499345555Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+2026-12-07T17:03:26.49934568Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.499346097Z stderr F main.accessLog.func1({0x5ac998, 0x13f9805af1d0}, 0x13f9804cd400)
+2026-12-07T17:03:26.499346264Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.49934643Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805af1d0?}, 0x13f98053bae0?)
+2026-12-07T17:03:26.499346555Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.49934668Z stderr F net/http.serverHandler.ServeHTTP({0x13f980556740?}, {0x5ac998?, 0x13f9805af1d0?}, 0x1?)
+2026-12-07T17:03:26.499346847Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.499347055Z stderr F net/http.(*conn).serve(0x13f98059cbd0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.499347222Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.499347639Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.499347764Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.515751347Z stdout F {"time":"2026-12-07T17:03:26.515713264Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.538771055Z stdout F {"time":"2026-12-07T17:03:26.538751389Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1025","query":"","ms":0}
+2026-12-07T17:03:26.558094264Z stdout F {"time":"2026-12-07T17:03:26.55793168Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1001","query":"","ms":0}
+2026-12-07T17:03:26.584186555Z stdout F {"time":"2026-12-07T17:03:26.583105222Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"","ms":0}
+2026-12-07T17:03:26.609837222Z stdout F {"time":"2026-12-07T17:03:26.609554847Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1002","query":"","ms":0}
+2026-12-07T17:03:26.63295368Z stdout F {"time":"2026-12-07T17:03:26.632459805Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1003","query":"","ms":0}
+2026-12-07T17:03:26.65171543Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:47492: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.651723305Z stderr F goroutine 62 [running]:
+2026-12-07T17:03:26.651724347Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.651724472Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.65172493Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.651725055Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.651725139Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.65172568Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.651730555Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+2026-12-07T17:03:26.651731264Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.651731847Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f980627770?}, 0x26cd3036?)
+2026-12-07T17:03:26.651732014Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.65173243Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f9805b9a18?, {0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+2026-12-07T17:03:26.651732555Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.651746055Z stderr F main.accessLog.func1({0x5ac998, 0x13f980627770}, 0x13f9806ce3c0)
+2026-12-07T17:03:26.65174643Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.651746639Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f980627770?}, 0x13f9805b9ae0?)
+2026-12-07T17:03:26.651747097Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.651747555Z stderr F net/http.serverHandler.ServeHTTP({0x13f980616840?}, {0x5ac998?, 0x13f980627770?}, 0x1?)
+2026-12-07T17:03:26.65174768Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.651750139Z stderr F net/http.(*conn).serve(0x13f98060b200, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.651750264Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.651750389Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.65175093Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.653391847Z stderr F 2026/12/07 17:03:26 http: panic serving 127.0.0.1:59466: runtime error: invalid memory address or nil pointer dereference
+2026-12-07T17:03:26.653395389Z stderr F goroutine 78 [running]:
+2026-12-07T17:03:26.653396805Z stderr F net/http.(*conn).serve.func1()
+2026-12-07T17:03:26.65339718Z stderr F 	net/http/server.go:1963 +0xac
+2026-12-07T17:03:26.653397514Z stderr F panic({0x56f9c8?, 0x5f0900?})
+2026-12-07T17:03:26.65339768Z stderr F 	runtime/panic.go:859 +0x120
+2026-12-07T17:03:26.653397805Z stderr F main.(*server).total(...)
+2026-12-07T17:03:26.653398264Z stderr F 	example.com/orders/cmd/orders/main.go:61
+2026-12-07T17:03:26.653400222Z stderr F main.(*server).getOrder(0x13f9805562c0, {0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+2026-12-07T17:03:26.653400389Z stderr F 	example.com/orders/cmd/orders/v1.go:25 +0x1c0
+2026-12-07T17:03:26.653400514Z stderr F net/http.HandlerFunc.ServeHTTP(0x13f98058e0c0?, {0x5ac998?, 0x13f9805af590?}, 0x26efdcad?)
+2026-12-07T17:03:26.653401055Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.65340118Z stderr F net/http.(*ServeMux).ServeHTTP(0x13f98053ba18?, {0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+2026-12-07T17:03:26.653401305Z stderr F 	net/http/server.go:2927 +0x194
+2026-12-07T17:03:26.653402972Z stderr F main.accessLog.func1({0x5ac998, 0x13f9805af590}, 0x13f9804cd900)
+2026-12-07T17:03:26.65340368Z stderr F 	example.com/orders/cmd/orders/main.go:99 +0x6c
+2026-12-07T17:03:26.65340443Z stderr F net/http.HandlerFunc.ServeHTTP(0x0?, {0x5ac998?, 0x13f9805af590?}, 0x13f98053bae0?)
+2026-12-07T17:03:26.653404972Z stderr F 	net/http/server.go:2362 +0x38
+2026-12-07T17:03:26.653405055Z stderr F net/http.serverHandler.ServeHTTP({0x13f980556840?}, {0x5ac998?, 0x13f9805af590?}, 0x1?)
+2026-12-07T17:03:26.65340518Z stderr F 	net/http/server.go:3440 +0xb0
+2026-12-07T17:03:26.653406389Z stderr F net/http.(*conn).serve(0x13f98059cea0, {0x5ace18, 0x13f9805cc120})
+2026-12-07T17:03:26.653406555Z stderr F 	net/http/server.go:2161 +0x5a0
+2026-12-07T17:03:26.653407055Z stderr F created by net/http.(*Server).Serve in goroutine 1
+2026-12-07T17:03:26.65340718Z stderr F 	net/http/server.go:3608 +0x3e8
+2026-12-07T17:03:26.67252818Z stdout F {"time":"2026-12-07T17:03:26.672373097Z","level":"INFO","msg":"request","method":"GET","path":"/orders","query":"page=7","ms":0}
+2026-12-07T17:03:26.689122472Z stdout F {"time":"2026-12-07T17:03:26.688761472Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1004","query":"","ms":0}
+2026-12-07T17:03:26.706552972Z stdout F {"time":"2026-12-07T17:03:26.706322347Z","level":"INFO","msg":"request","method":"GET","path":"/orders/1005","query":"","ms":0}
+2026-12-07T17:03:26.723812555Z stdout F {"time":"2026-12-07T17:03:26.723561389Z","level":"INFO","msg":"import queued","lines":2}
+2026-12-07T17:03:26.723814139Z stdout F {"time":"2026-12-07T17:03:26.723600097Z","level":"INFO","msg":"request","method":"POST","path":"/import","query":"","ms":0}
+2026-12-07T17:03:26.723814555Z stdout F {"time":"2026-12-07T17:03:26.723697472Z","level":"INFO","msg":"order imported","id":"1101"}
+2026-12-07T17:03:26.728132972Z stderr F panic: runtime error: index out of range [2] with length 2
+2026-12-07T17:03:26.728133472Z stderr F 
+2026-12-07T17:03:26.728134555Z stderr F goroutine 7 [running]:
+2026-12-07T17:03:26.728137347Z stderr F main.(*server).importWorker(0x13f9805562c0)
+2026-12-07T17:03:26.728137472Z stderr F 	example.com/orders/cmd/orders/main.go:84 +0x314
+2026-12-07T17:03:26.728137639Z stderr F created by main.main in goroutine 1
+2026-12-07T17:03:26.728144055Z stderr F 	example.com/orders/cmd/orders/main.go:114 +0x224
